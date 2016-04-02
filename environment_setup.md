@@ -22,3 +22,6 @@
   * http://www.st.com/web/en/catalog/tools/PF258168
 * Clone Git repository to your local machine
   * git clone https://github.com/far-far-away-science/hab-v2.git
+# Optional
+* STM32CubeL0 (board configuration and SDK)
+http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1743/LN1897/PF260508
