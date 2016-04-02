@@ -1,5 +1,6 @@
 * Install Git SCM
   * https://git-scm.com/download/win
+![git commit options](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/git-install.png)
 * Install Java RE (pick either x86 or x64, you will have to install matching Eclipse CDT)
   * http://www.java.com/en/download/manual.jsp 
 * Download and unzip Eclipse (CDT, make sure it matches your Java RE architecture)
