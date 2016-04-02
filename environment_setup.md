@@ -9,3 +9,6 @@
   * https://launchpad.net/gcc-arm-embedded/+download
 * Download and install ST-Link USB driver
   * http://www.st.com/web/en/catalog/tools/PF260219
+* Download 
+  * http://www.st.com/web/en/catalog/tools/PF260217
+![st-link firmware update](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/st-link-firmware-update.png)
