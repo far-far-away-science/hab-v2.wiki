@@ -1,3 +1,5 @@
+* Install Git SCM
+  * https://git-scm.com/download/win
 * Install Java RE (pick either x86 or x64, you will have to install matching Eclipse CDT)
   * http://www.java.com/en/download/manual.jsp 
 * Download and unzip Eclipse (CDT, make sure it matches your Java RE architecture)
