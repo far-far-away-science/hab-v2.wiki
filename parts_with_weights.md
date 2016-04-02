@@ -2,13 +2,16 @@
 
 * Budget 1'600 gr (max 1'800 gr)
   * 195 gr 1x GoPro 4
-* 1'405 gr Remaining
+  * 52 gr 2x Copernicus II
+* 1'353 gr Remaining
 
 # New hardware
 
 * GoPro 4 Black + SD card + Extra Battery in housing
   * 195 gr
   * 187 gr with skeleton backdoor. If we use main skeleton housing we might get 185 gr or so.
+* Copernicus II (Sparkfun breakout board) with antenna (we can put chip on our board and it will save some weight).
+  * 26 gr
 
 # Old hardware
 
