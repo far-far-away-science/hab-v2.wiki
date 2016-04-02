@@ -2,5 +2,5 @@
   * 215 gr
   * 190 minutes of recording on battery life time in 1080p, recording occupies < 32GB
 * GoPro 4 Black + SD card + Extra Battery in housing
-  * 170 gr
+  * 195 gr
  
