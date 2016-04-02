@@ -25,5 +25,7 @@
 
 # Optional
 
+* Eagle PCB (required to work with schematic and printed circuit boards layouts)
+  * http://www.cadsoftusa.com/download-eagle/
 * STM32CubeL0 (board configuration and SDK)
 http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1743/LN1897/PF260508
