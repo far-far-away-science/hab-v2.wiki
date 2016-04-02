@@ -5,3 +5,5 @@
   * http://www.java.com/en/download/manual.jsp 
 * Download and unzip Eclipse (CDT, make sure it matches your Java RE architecture)
   * http://www.eclipse.org/downloads
+* Download and install ARM GCC toolset (use installer and default location)
+  * https://launchpad.net/gcc-arm-embedded/+download
