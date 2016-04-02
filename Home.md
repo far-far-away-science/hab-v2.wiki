@@ -7,3 +7,7 @@ Welcome to the hab-v2 wiki!
 ***
 
 * [Parts with weights](parts_with_weights)
+
+***
+
+* [RF receivers for quadcopter APRS/ADF](rf_receivers_for_quadcopter)
