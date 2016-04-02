@@ -1,8 +1,8 @@
 # Total
 
-Budget 1600gr (max 1800gr)
-* 390gr 2x GoPro 4
-1210 gr Remaining
+* Budget 1600gr (max 1800gr)
+  * 390gr 2x GoPro 4
+* 1210 gr Remaining
 
 # New hardware
 
