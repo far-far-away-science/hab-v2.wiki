@@ -1,3 +1,4 @@
+# Required
 * Install Git SCM
   * https://git-scm.com/download/win
 ![git commit options](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/git-install.png)
