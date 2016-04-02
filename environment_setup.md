@@ -14,3 +14,5 @@
 ![st-link firmware update](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/st-link-firmware-update.png)
 * Download and install ST-Link utility (this is used to upload code image to the board)
   * http://www.st.com/web/en/catalog/tools/PF258168
+* Clone Git repository to your local machine
+  * git clone https://github.com/far-far-away-science/hab-v2.git
