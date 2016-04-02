@@ -9,6 +9,8 @@
   * https://launchpad.net/gcc-arm-embedded/+download
 * Download and install ST-Link USB driver
   * http://www.st.com/web/en/catalog/tools/PF260219
-* Download 
+* Download ST-Link firmware update utility (you need to update firmware on your NUCLEO board)
   * http://www.st.com/web/en/catalog/tools/PF260217
 ![st-link firmware update](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/st-link-firmware-update.png)
+* Download ST-Link utility (this is used to upload code image to the board)
+  * http://www.st.com/web/en/catalog/tools/PF258168
