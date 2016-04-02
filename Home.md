@@ -6,7 +6,8 @@ Welcome to the hab-v2 wiki!
 
 ***
 
-* [Parts with weights](parts_with_weights)
+* [Balloon parts with weights](parts_with_weights)
+* [Quadcopter parts with weight](quadcopter_parts_with_weights)
 
 ***
 
