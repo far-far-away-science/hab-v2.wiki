@@ -7,3 +7,5 @@
   * http://www.eclipse.org/downloads
 * Download and install ARM GCC toolset (use installer and default location)
   * https://launchpad.net/gcc-arm-embedded/+download
+* Download and install ST-Link USB driver
+  * http://www.st.com/web/en/catalog/tools/PF260219
