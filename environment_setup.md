@@ -19,7 +19,7 @@
   * http://cygwin.com/install.html
 ![installing make](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/cygwin-make.PNG)
 * Add make to PATH
-![add make to path](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/setup-make-path.PNG)
+![add make and GNU ARM tools to path](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/setup-make-path.PNG)
 * Clone Git repository to your local machine
   * git clone https://github.com/far-far-away-science/hab-v2.git
 
