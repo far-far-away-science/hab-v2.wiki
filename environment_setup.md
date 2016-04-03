@@ -18,9 +18,10 @@
 ![st-link firmware update](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/st-link-firmware-update.png)
 * Download and install ST-Link utility (this is used to upload code image to the board)
   * http://www.st.com/web/en/catalog/tools/PF258168
-* Install GNU make (Cygwin). Make sure to select make tool as it's not on by default.
+* Install GNU make / gdb (using Cygwin). Make sure to select **make** and **gdb** tools as it's not on by default.
   * http://cygwin.com/install.html
 ![installing make](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/cygwin-make.PNG)
+![installing gdb](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/cygwin-install-gdb.PNG)
 * Add make and GNU ARM tools to PATH
 ![add make and GNU ARM tools to path](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/setup-path-environment-variable.PNG)
 * Clone Git repository to your local machine
