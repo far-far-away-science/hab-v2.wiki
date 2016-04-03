@@ -6,11 +6,6 @@
   * http://www.java.com/en/download/manual.jsp 
 * Download and unzip Eclipse (CDT, make sure it matches your Java RE architecture)
   * http://www.eclipse.org/downloads
-* Install GNU ARM Eclipse plugin
-  * http://gnuarmeclipse.github.io/downloads
-![installing new plugins in eclipse](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-plugin-install.png)
-![Add new plugin update site to eclipse](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-add-gnuarm-update-site.png)
-![Install GNU ARM plugin](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-gnuarm-plugin-install.png)
 * Download and install ARM GCC toolset (use installer and default location)
   * https://launchpad.net/gcc-arm-embedded/+download
 * Download and install ST-Link USB driver
