@@ -27,5 +27,7 @@
 
 * Eagle PCB (required to work with schematic and printed circuit boards layouts)
   * http://www.cadsoftusa.com/download-eagle/
-* STM32CubeL0 (board configuration and SDK)
+* STM32CubeMX (generates header / source files to initialize the board)
+  * http://www.st.com/web/en/catalog/tools/PF259242
+* STM32CubeL0 (SDK)
   * http://www.st.com/web/catalog/tools/FM147/CL1794/SC961/SS1743/LN1897/PF260508
