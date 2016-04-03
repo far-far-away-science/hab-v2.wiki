@@ -9,4 +9,11 @@
 
 # Compile and Run
 
+1. Compile project (CTRL+B)
+1. Plug your NUCLEO board to your PC's USB port
+1. Then start ST-Link utility
+1. Connect to device
+1. Select binary image to flash
+1. Program it!!!
+
 # Debug
