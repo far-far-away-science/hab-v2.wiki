@@ -27,8 +27,8 @@
 gdb_memory_map disable
 ```
 
-1. Go to **scripts\board** folder and copy file **st_nucleo_l1.cfg** to **st_nucleo_l0.cfg**
-1. Open new st_nucleo_l0.cfg file and make sure it looks like this (make sure you use **stm32l0.cfg** and not **stm32l1.cfg**):
+3. Go to **scripts\board** folder and copy file **st_nucleo_l1.cfg** to **st_nucleo_l0.cfg**
+3. Open new st_nucleo_l0.cfg file and make sure it looks like this (make sure you use **stm32l0.cfg** and not **stm32l1.cfg**):
 
 ```
 source [find interface/stlink-v2-1.cfg]
