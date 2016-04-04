@@ -37,3 +37,12 @@ reset_config srst_only
 * Now go to Eclipse. Go to "Window\Preferences" menu. Select "Run\Debug\OpenOCD"
 * In a "Folder" specify bin-x64 folder (in a directory where you installed your OpenOCD)
 ![openocd path](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-openocd-1.PNG)
+* Go to menu "Run\Debug Configurations" and select "GDB OpenOCD Debugging"
+* Add new launch configuration using (+) icon above the list
+* Select project you want to debug by pressing "Browse" button
+* Go to "Debugger" tab and enter the following text into "Config options:"
+```
+-f openocd.cfg -f interface/stlink-v2-1.cfg -f board/st_nucleo_l0.cfg
+```
+* In "GDB Client Setup/Executable" enter full path to "arm-none-eabi-gdb.exe" file.
+![debug config](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-openocd-2.PNG)
