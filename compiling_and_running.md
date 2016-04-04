@@ -22,11 +22,11 @@
 
 1. Go to the folder where you unzipped OpenOCD
 1. Go to scripts folder and create file openocd.cfg which contains one line:
-`gdb_memory_map disable`
+    gdb_memory_map disable
 1. Go to scripts\board folder and copy file st_nucleo_l1.cfg to st_nucleo_l0.cfg
 1. Open new st_nucleo_l0.cfg file and make sure it looks like this:
-`source [find interface/stlink-v2-1.cfg]`
-`transport select hla_swd
-source [find target/stm32l0.cfg]
-reset_config srst_only`
+    source [find interface/stlink-v2-1.cfg]
+    transport select hla_swd
+    source [find target/stm32l0.cfg]
+    reset_config srst_only
 1. d
