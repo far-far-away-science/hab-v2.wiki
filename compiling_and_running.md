@@ -34,3 +34,5 @@ transport select hla_swd
 source [find target/stm32l0.cfg]
 reset_config srst_only
 ```
+* Now go to Eclipse. Go to "Window\Preferences" menu. Select "Run\Debug\OpenOCD"
+* In a "Folder" specify bin-x64 folder (in a directory where you installed your OpenOCD)
