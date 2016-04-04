@@ -2,8 +2,8 @@
 
 * Budget 1'600 gr (max 1'800 gr)
   * 195 gr 1x GoPro 4
-  * 52 gr 2x Copernicus II
-* 1'353 gr Remaining
+  * 30 gr 1x Copernicus II (we can go with one board, we just need to code it properly so we remember last good message in EEPROM or some other persistent storage).
+* 1'375 gr Remaining
 
 # New hardware
 
