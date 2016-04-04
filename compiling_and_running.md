@@ -20,13 +20,13 @@
 
 # Debug
 
-1. Go to the folder where you unzipped OpenOCD
-1. Go to **scripts** folder and create file **openocd.cfg** which contains one line:
+* Go to the folder where you unzipped OpenOCD
+* Go to **scripts** folder and create file **openocd.cfg** which contains one line:
 ```
 gdb_memory_map disable
 ```
-3. Go to **scripts\board** folder and copy file **st_nucleo_l1.cfg** to **st_nucleo_l0.cfg**
-3. Open new st_nucleo_l0.cfg file and make sure it looks like this (make sure you use **stm32l0.cfg** and not **stm32l1.cfg**):
+* Go to **scripts\board** folder and copy file **st_nucleo_l1.cfg** to **st_nucleo_l0.cfg**
+* Open new st_nucleo_l0.cfg file and make sure it looks like this (make sure you use **stm32l0.cfg** and not **stm32l1.cfg**):
 
 ```
 source [find interface/stlink-v2-1.cfg]
