@@ -1,0 +1,1 @@
+* Quite possibly GoPro might have shut down due to overheating. Case didn't have any space around GoPro. We need to test everything assembled and maybe in low pressure (2 hour test) before launching.
