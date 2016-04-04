@@ -49,3 +49,5 @@ reset_config srst_only
 ![debug config](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-openocd-3.PNG)
 * Go to "Common" tab and select project you want to debug in "Shared file".
 ![common config](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-openocd-4.PNG)
+* Now you can start debugger by selecting Bug icon in toolbar and picking configuration you just created.
+![start debugger](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-debug.png)
