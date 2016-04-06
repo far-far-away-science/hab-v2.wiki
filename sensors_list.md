@@ -1,3 +1,5 @@
+Ranges are a ballpark for now (I just filled in something close to what might make sense)
+
 | G | Count | Interface        | Range        | Description |
 |:-:|------:|:----------------:|:------------:|:------------|
 || >= 2x | ?                | -60C...+60C  | outside ambient temperature sensors |
