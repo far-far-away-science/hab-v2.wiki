@@ -6,6 +6,7 @@ Welcome to the hab-v2 wiki!
 
 ***
 
+* [Sensors list](sensors_list)
 * [Balloon parts with weights](parts_with_weights)
 * [Quadcopter parts with weight](quadcopter_parts_with_weights)
 
