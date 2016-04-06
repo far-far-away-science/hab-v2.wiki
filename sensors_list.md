@@ -3,3 +3,7 @@
 | >= 2x | ?         | -60C...+60C  | outside ambient temperature sensors |
 |    1x | ?         | -40C...+130C | inside the package ambient temperature sensors |
 | >= 2x | ?         | -60C...+130C | contact temperature sensors in contact with metal foil exposed to the sun and hidden from the sun |
+|     ? | ?         | -50C...+130C | contact temperature sensor for the battery |
+|     1 | ?         | -50C...+130C | contact temperature sensor for GPS chip |
+|     1 | ?         | -50C...+130C | contact temperature sensor for GPS antenna |
+|     ? | ?         | -50C...+130C | contact temperature sensor for cameras |
