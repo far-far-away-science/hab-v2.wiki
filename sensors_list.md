@@ -12,3 +12,4 @@
 |     1 | UART or SPI      | ?            | thermal vision camera |
 |     2 | N/A              | N/A          | panorama cameras (GoPro 2 or similar) |
 |     1 | UART or SPI or ? | N/A          | balloon pop camera **will need either GPS coordinates or be controlled by main MCU in case there is no enough power for 2 or so hours** |
+|     2 | ?                | N/A          | Sensor to detect if off the shelf cameras are recording, we can use photo diode or photo resistor for that (in case there is no way to get this information from the camera reliably using some UART or USB interface) |
