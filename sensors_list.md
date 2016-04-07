@@ -10,7 +10,7 @@ Ranges are a ballpark for now (I just filled in something close to what might ma
 ||     1 | ?                | -50C...+130C || contact temperature sensor for GPS antenna |
 ||     ? | ?                | -50C...+130C || contact temperature sensor for cameras |
 ||     ? | Built in         | N/A          || built in MCU temperature sensors |
-||     1 | 4x GPIO + interrupts | -60..120 C            || ultrasonic temperature sensors |
+||     1 | 4x GPIO + interrupts | -60..120 C  || ultrasonic temperature sensor. See this [article](http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry) from Jim Williams
 ||     1 | UART or SPI      | ?            || thermal vision camera |
 ||     2 | N/A              | N/A          || panorama cameras (GoPro 2 or similar) |
 ||     1 | UART or SPI or ? | N/A          || balloon pop camera **will need either GPS coordinates or be controlled by main MCU in case there is no enough power for 2 or so hours** |
