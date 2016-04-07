@@ -11,7 +11,7 @@ Ranges are a ballpark for now (I just filled in something close to what might ma
 ||     ? | ?                | -50C...+130C || contact temperature sensor for cameras |
 ||     ? | Built in         | N/A          || built in MCU temperature sensors |
 ||     1 | 4x GPIO + interrupts | -40..85C [datasheet](http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf)  | ~ $25-50 for left parts? (ultrasonic transducer already available)| ultrasonic temperature sensor. See this [article](http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry) from Jim Williams
-||     1 | I2C of SPI       | -10...65C    | $190 | thermal vision camera |
+||     1 | I2C of SPI       | -10...65C    | $190 | thermal vision camera [LIST1](http://www.digikey.com/product-search/en/sensors-transducers/image-sensors-camera/1966754?k=&pv183=7900&FV=fff4001e%2Cfff802a2&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25) |
 ||     2 | N/A              | N/A          || panorama cameras (GoPro 2 or similar) |
 ||     1 | UART or SPI or ? | N/A          || balloon pop camera **will need either GPS coordinates or be controlled by main MCU in case there is no enough power for 2 or so hours** |
 ||     2 | ?                | N/A          || sensor to detect if off the shelf cameras are recording, we can use photo diode or photo resistor for that (in case there is no way to get this information from the camera reliably using some UART or USB interface) |
