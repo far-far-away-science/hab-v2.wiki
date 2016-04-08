@@ -4,9 +4,9 @@
 |:----------|-----:|-------:|
 | beam v1   |      | 40 gr  |
 | beam v2   | x6   | 43 gr  |
-| bottom discs |   | 108 gr |
+| bottom discs | x4   | 108 gr |
 | skirt     |      | 125 gr |
-| drogue with beams | | 600 gr | 
+| drogue with beams (2 discs and 6 beams) | | 600 gr | 
 | antenna   |      | 80 gr  |
 
 * Budget 1'600 gr (max 1'800 gr)
