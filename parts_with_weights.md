@@ -3,7 +3,7 @@
 | case part | cunt | weight |
 |:----------|-----:|-------:|
 | beam v1   |      | 40 gr  |
-| beam v2   |      | 43 gr  |
+| beam v2   | x6   | 43 gr  |
 | bottom discs |   | 108 gr |
 | skirt     |      | 125 gr |
 
