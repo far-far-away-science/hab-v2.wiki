@@ -1,5 +1,10 @@
 # Total
 
+| case part | cunt | weight |
+|:----------|-----:|-------:|
+| beam v1   |      | 40 gr  |
+| beam v2   |      | 43 gr  |
+
 * Budget 1'600 gr (max 1'800 gr)
   * 195 gr 1x GoPro 4
   * 30 gr 1x Copernicus II (we can go with one board, we just need to code it properly so we remember last good message in EEPROM or some other persistent storage).
