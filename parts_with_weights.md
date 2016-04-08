@@ -4,6 +4,7 @@
 |:----------|-----:|-------:|
 | beam v1   |      | 40 gr  |
 | beam v2   |      | 43 gr  |
+| bottom discs |   | 108 gr |
 
 * Budget 1'600 gr (max 1'800 gr)
   * 195 gr 1x GoPro 4
