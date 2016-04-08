@@ -7,6 +7,7 @@
 | bottom discs |   | 108 gr |
 | skirt     |      | 125 gr |
 | drogue with beams | | 600 gr | 
+| antenna   |      | 80 gr  |
 
 * Budget 1'600 gr (max 1'800 gr)
   * 195 gr 1x GoPro 4
