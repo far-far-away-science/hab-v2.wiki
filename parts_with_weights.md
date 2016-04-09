@@ -19,6 +19,7 @@
   * 215 gr
   * 190 minutes of recording on battery life time in 1080p, recording occupies < 32GB
 * Case
+
 | case part | count | weight |
 |:----------|------:|-------:|
 | beam v1   |       | 40 gr  |
