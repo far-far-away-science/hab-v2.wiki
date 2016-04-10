@@ -25,8 +25,8 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>1</td>
     <td>USART1, PA9(TX), PA10(RX), GND, +3.3V</td>
-    <td>57$ (87$)</td>
-    <td>25gr</td>
+    <td>45$</td>
+    <td>?</td>
   </tr>
   <tr>
     <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor link)</td>
