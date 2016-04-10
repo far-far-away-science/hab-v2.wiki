@@ -1,7 +1,7 @@
 Confirmed sensors / devices
 
 |G|Count| Interface(Pins)                                                                      |Price|Weight|
-|-|----:|:-------------------------------------------------------------------------------------|----:|-----:|
+|:-|----:|:-------------------------------------------------------------------------------------|----:|-----:|
 |Y| 1   | USART1, PA9(TX), PA10(RX), GND, +3.3V                                                | 50$ | 25gr |
 
 Ranges are a ballpark for now (I just filled in something close to what might make sense)
