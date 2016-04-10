@@ -9,14 +9,14 @@ Confirmed sensors / devices
     <th>Weight</th>
   </tr>
   <tr>
-    <td colspan="5">APRS audio out (connects to filter and then HX1)</td>
+    <td colspan="5">APRS audio out (connects to filter and then <a href="http://www.radiometrix.com/content/hx1">HX1</a>)</td>
   </tr>
   <tr>
     <td>Y</td>
     <td>1</td>
     <td>DAC1, PA4</td>
     <td>N/A</td>
-    <td>N/A</td>
+    <td>$48</td>
   </tr>
   <tr>
     <td colspan="5">Copernicus 2 GPS (<a href="https://www.sparkfun.com/products/10922">Chip</a>, <a href="https://www.sparkfun.com/products/11858">Breakout board</a>)</td>
