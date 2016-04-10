@@ -20,12 +20,6 @@ Confirmed sensors / devices
   </tr>
 </table>
 
-
-| G |Count| Interface(Pins)                                                                      |Price|Weight|
-|:-:|----:|:-------------------------------------------------------------------------------------|----:|-----:|
-| Copernicus II GPS |||||
-| Y | 1   | | 50$ | 25gr |
-
 Ranges are a ballpark for now (I just filled in something close to what might make sense)
 
 |G| Count | Interface        | Range        | Price | Description |
