@@ -18,6 +18,14 @@
 1. Program it!!!
 ![ST-Link flashing program](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/st-link-program.gif)
 
+# Calling ST-Link from Eclipse
+
+* To save work opening and closing ST-Link (you cannot debug while it's opened and vice versa) you can configure ST-Link as an external tool in Eclipse.
+* Open external tools configuration
+![externhal tools config](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/st-link-in-eclipse-run-config.png)
+* Add new program and configure it thusly:
+![configure st-link](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/st-link-in-eclipse.PNG)
+
 # Debug
 
 * Go to the folder where you unzipped OpenOCD
