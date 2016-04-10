@@ -15,8 +15,8 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>1</td>
     <td>DAC1, PA4</td>
-    <td>N/A</td>
     <td>$48</td>
+    <td>?</td>
   </tr>
   <tr>
     <td colspan="5">Copernicus 2 GPS (<a href="https://www.sparkfun.com/products/10922">Chip</a>, <a href="https://www.sparkfun.com/products/11858">Breakout board</a>)</td>
