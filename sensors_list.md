@@ -28,6 +28,16 @@ Confirmed sensors / devices
     <td>57$ (87$)</td>
     <td>25gr</td>
   </tr>
+  <tr>
+    <td colspan="5">MS5803-01BA Pressure Sensor (<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">link</a>)</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>1</td>
+    <td>I2C or SPI, ?Pins to be determined?</td>
+    <td>20$</td>
+    <td>?</td>
+  </tr>
 </table>
 
 Ranges are a ballpark for now (I just filled in something close to what might make sense)
