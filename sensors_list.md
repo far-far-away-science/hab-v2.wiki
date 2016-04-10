@@ -9,7 +9,7 @@ Confirmed sensors / devices
     <th>Weight</th>
   </tr>
   <tr>
-    <td colspan="5">APRS audio out (connects to filter and then <a href="http://www.radiometrix.com/content/hx1">HX1</a>)</td>
+    <td colspan="5">APRS audio out (connects to filter and then <a href="http://www.radiometrix.com/content/hx1">HX1</a>, shop is <a href="http://www.lemosint.com/radiometrix/vhf.php">here</a>)</td>
   </tr>
   <tr>
     <td>Y</td>
