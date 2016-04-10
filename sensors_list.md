@@ -15,7 +15,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>1</td>
     <td>USART1, PA9(TX), PA10(RX), GND, +3.3V</td>
-    <td>57$ or 87$</td>
+    <td>57$ (87$)</td>
     <td>25gr</td>
   </tr>
 </table>
