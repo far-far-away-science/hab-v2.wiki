@@ -11,13 +11,20 @@ Confirmed sensors / devices
   <tr>
     <td colspan="5">Copernicus 2 GPS ([Chip](https://www.sparkfun.com/products/10922), [Breakout board](https://www.sparkfun.com/products/11858))</td>
   </tr>
+  <tr>
+    <th>Y</th>
+    <th>1</th>
+    <th>USART1, PA9(TX), PA10(RX), GND, +3.3V</th>
+    <th>57$ or 87$</th>
+    <th>25gr</th>
+  </tr>
 </table>
 
 
 | G |Count| Interface(Pins)                                                                      |Price|Weight|
 |:-:|----:|:-------------------------------------------------------------------------------------|----:|-----:|
 | Copernicus II GPS |||||
-| Y | 1   | USART1, PA9(TX), PA10(RX), GND, +3.3V                                                | 50$ | 25gr |
+| Y | 1   | | 50$ | 25gr |
 
 Ranges are a ballpark for now (I just filled in something close to what might make sense)
 
