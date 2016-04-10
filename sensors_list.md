@@ -29,7 +29,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor link)</td>
+    <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor)</td>
   </tr>
   <tr>
     <td>Y</td>
