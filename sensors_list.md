@@ -1,5 +1,19 @@
 Confirmed sensors / devices
 
+<table>
+  <tr>
+    <th>G</th>
+    <th>Count</th>
+    <th>Interface, Pins(Function)</th>
+    <th>Price</th>
+    <th>Weight</th>
+  </tr>
+  <tr>
+    <td colspan="5">Copernicus 2 GPS ([Chip](https://www.sparkfun.com/products/10922), [Breakout board](https://www.sparkfun.com/products/11858))</td>
+  </tr>
+</table>
+
+
 | G |Count| Interface(Pins)                                                                      |Price|Weight|
 |:-:|----:|:-------------------------------------------------------------------------------------|----:|-----:|
 | Copernicus II GPS |||||
