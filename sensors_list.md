@@ -9,7 +9,7 @@ Confirmed sensors / devices
     <th>Weight</th>
   </tr>
   <tr>
-    <td colspan="5">Copernicus 2 GPS ([Chip](https://www.sparkfun.com/products/10922), [Breakout board](https://www.sparkfun.com/products/11858))</td>
+    <td colspan="5">Copernicus 2 GPS (<a href="https://www.sparkfun.com/products/10922">Chip</a>, <a href="https://www.sparkfun.com/products/11858">Breakout board</a>)</td>
   </tr>
   <tr>
     <td>Y</td>
