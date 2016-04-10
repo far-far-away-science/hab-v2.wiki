@@ -4,7 +4,7 @@ Confirmed sensors / devices
   <tr>
     <th>G</th>
     <th>Count</th>
-    <th width="100%">Interface, Pins(Function)</th>
+    <th width="100%">Interface, MCU Pins(Function)</th>
     <th>Price</th>
     <th>Weight</th>
   </tr>
