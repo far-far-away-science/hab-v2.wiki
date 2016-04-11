@@ -58,6 +58,17 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
+    <td colspan="6"><a href="http://www.ti.com/product/ads1247">ADS1247</a> 4 channel ADC to connect internal analogue devices</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>A</td>
+    <td>1</td>
+    <td>SPI, <b>pins to be determined</b></td>
+    <td>12$</td>
+    <td>?</td>
+  </tr>
+  <tr>
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> external Humidity/Temperature Sensor</td>
   </tr>
   <tr>
