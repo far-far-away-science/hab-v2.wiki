@@ -79,6 +79,17 @@ Confirmed sensors / devices
     <td>1.5$</td>
     <td>?</td>
   </tr>
+</table>
+
+<table>
+  <tr>
+    <th>G</th>
+    <th>Board</th>
+    <th>Count</th>
+    <th width="100%">Interface, MCU Pins(Function)</th>
+    <th>Price</th>
+    <th>Weight</th>
+  </tr>
   <tr>
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series SPI</a> or <a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-021-001S/480-5909-ND/4865116">HIH9000 Series I2C</a> external Humidity/Temperature Sensor</td>
   </tr>
