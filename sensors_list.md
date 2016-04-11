@@ -79,6 +79,17 @@ Confirmed sensors / devices
     <td>20$</td>
     <td>?</td>
   </tr>
+  <tr>
+    <td colspan="6">(<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">ADS1148</a> ADC)</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td></td>
+    <td>1</td>
+    <td>SPI, <b>pins to be determined</b></td>
+    <td>20$</td>
+    <td>?</td>
+  </tr>
 </table>
 
 REFORMAT:
