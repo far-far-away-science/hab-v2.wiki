@@ -81,6 +81,14 @@ Confirmed sensors / devices
   </tr>
 </table>
 
+
+
+
+
+
+
+REFORMAT:
+
 Ranges are a ballpark for now (I just filled in something close to what might make sense)
 
 |G| Count | Interface        | Range        | Price | Description |
