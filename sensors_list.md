@@ -1,10 +1,11 @@
 Confirmed sensors / devices
 
-* [A] com-telemetry MCU board (will sit on it's side so we don't need to bend wires up and down)
-* [B] no-sun sensors board
 * [C] top of the case sensors board
 
 # Board A
+
+Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up and down). This is a main board which is critical for mission success.
+
 <table>
   <tr>
     <th>G</th>
@@ -76,6 +77,8 @@ Confirmed sensors / devices
 </table>
 
 # Board B
+
+No-sun sensors board. This board is created to simplify assembly and reduce number of wires.
 
 <table>
   <tr>
