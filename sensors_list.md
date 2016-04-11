@@ -1,9 +1,8 @@
 Confirmed sensors / devices
 
 * [A] com-telemetry MCU board
-* [B] balloon popping board
-* [C] no-sun sensors board
-* [D] sensors without board at the top of the package
+* [B] no-sun sensors board
+* [C] sensors without board at the top of the package
 
 <table>
   <tr>
@@ -62,7 +61,7 @@ Confirmed sensors / devices
   </tr>
   <tr>
     <td>Y</td>
-    <td>C</td>
+    <td>B</td>
     <td>1</td>
     <td>SPI, <b>pins to be determined</b></td>
     <td>23$</td>
