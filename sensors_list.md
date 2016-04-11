@@ -43,7 +43,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>A</td>
     <td>1</td>
-    <td>I2C or SPI, ?Interface and pins to be determined?</td>
+    <td>SPI, ?pins to be determined?</td>
     <td>20$</td>
     <td>?</td>
   </tr>
