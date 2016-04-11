@@ -75,7 +75,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>A</td>
     <td>2</td>
-    <td>analogue to ADS1247 chip</td>
+    <td>analogue to ADS1247 chip on board A</td>
     <td>1.5$</td>
     <td>?</td>
   </tr>
@@ -119,7 +119,18 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>B</td>
     <td>3</td>
-    <td>analogue to ADS1248 chip</td>
+    <td>analogue to ADS1248 chip on board B</td>
+    <td>1.5$</td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for sun-side copper disc</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>C</td>
+    <td>1</td>
+    <td>analogue to ADS1247 chip on board A</td>
     <td>1.5$</td>
     <td>?</td>
   </tr>
