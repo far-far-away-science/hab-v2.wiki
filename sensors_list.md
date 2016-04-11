@@ -36,6 +36,17 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
+    <td colspan="5">(<a href="https://www.sparkfun.com/products/9045">ADXL345</a> 3-Axis Accelerometer)</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>A</td>
+    <td>1</td>
+    <td>SPI or I2C, <b>pins to be determined</b></td>
+    <td>10$</td>
+    <td>?</td>
+  </tr>
+  <tr>
     <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> Humidity/Temperature Sensor)</td>
   </tr>
   <tr>
