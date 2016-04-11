@@ -124,6 +124,17 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
+    <td colspan="6">Camera recording sensors <b>TBD</b></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>B</td>
+    <td>2</td>
+    <td>analogue to ADS1248 chip on board B</td>
+    <td>?</td>
+    <td>?</td>
+  </tr>
+  <tr>
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for sun-side copper disc</td>
   </tr>
   <tr>
