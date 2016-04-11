@@ -69,6 +69,17 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
+    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for GPS chip and batteries</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>A</td>
+    <td>2</td>
+    <td>analogue to ADS1247 chip</td>
+    <td>1.5$</td>
+    <td>?</td>
+  </tr>
+  <tr>
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> external Humidity/Temperature Sensor</td>
   </tr>
   <tr>
