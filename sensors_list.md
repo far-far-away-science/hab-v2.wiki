@@ -83,13 +83,13 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> external Humidity/Temperature Sensor</td>
+    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series SPI</a> or <a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-021-001S/480-5909-ND/4865116">HIH9000 Series I2C</a> external Humidity/Temperature Sensor</td>
   </tr>
   <tr>
     <td></td>
     <td>B</td>
     <td>1</td>
-    <td>SPI, <b>pins to be determined</b> (also available in I2C but <a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-021-001S/480-5909-ND/4865116">expensive</a>)</td>
+    <td>I2C, <b>pins to be determined</b></td>
     <td>23$</td>
     <td>?</td>
   </tr>
