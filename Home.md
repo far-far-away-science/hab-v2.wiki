@@ -18,3 +18,7 @@ Welcome to the hab-v2 wiki!
 
 * [Fox hunt](fox_hunt)
 * [Hardware checks](hardware_checks)
+
+***
+
+* [Future sensors list](future_sensors_list)
