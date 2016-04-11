@@ -136,6 +136,8 @@ Confirmed sensors / devices
   </tr>
 </table>
 
+Hardware to be placed:
+* ultrasonic temperature sensor
 Unused ports:
 * 1x analogue on board A
 * 3x analogue on board B
