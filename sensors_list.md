@@ -90,7 +90,7 @@ Confirmed sensors / devices
     <td>B</td>
     <td>1</td>
     <td>I2C, <b>pins to be determined</b></td>
-    <td>23$</td>
+    <td>70$</td>
     <td>?</td>
   </tr>
   <tr>
