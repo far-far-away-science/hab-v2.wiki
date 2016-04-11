@@ -14,7 +14,7 @@ Confirmed sensors / devices
     <th>Weight</th>
   </tr>
   <tr>
-    <td colspan="5">APRS audio out (connects to filter and then <a href="http://www.radiometrix.com/content/hx1">HX1</a>, shop is <a href="http://www.lemosint.com/radiometrix/vhf.php">here</a>)</td>
+    <td colspan="6">APRS audio out (connects to filter and then <a href="http://www.radiometrix.com/content/hx1">HX1</a>, shop is <a href="http://www.lemosint.com/radiometrix/vhf.php">here</a>)</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -25,7 +25,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">Copernicus 2 GPS (<a href="https://www.sparkfun.com/products/10922">Chip</a>, <a href="https://www.sparkfun.com/products/11858">Breakout board</a>, <a href="https://www.sparkfun.com/products/177">antenna</a>)</td>
+    <td colspan="6">Copernicus 2 GPS (<a href="https://www.sparkfun.com/products/10922">Chip</a>, <a href="https://www.sparkfun.com/products/11858">Breakout board</a>, <a href="https://www.sparkfun.com/products/177">antenna</a>)</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -36,7 +36,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">(<a href="https://www.sparkfun.com/products/9045">ADXL345</a> 3-Axis Accelerometer)</td>
+    <td colspan="6">(<a href="https://www.sparkfun.com/products/9045">ADXL345</a> 3-Axis Accelerometer)</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -47,7 +47,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> payload Humidity/Temperature Sensor)</td>
+    <td colspan="6">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> payload Humidity/Temperature Sensor)</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -58,7 +58,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> external Humidity/Temperature Sensor)</td>
+    <td colspan="6">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> external Humidity/Temperature Sensor)</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -69,7 +69,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor)</td>
+    <td colspan="6">(<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor)</td>
   </tr>
   <tr>
     <td>Y</td>
