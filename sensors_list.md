@@ -80,7 +80,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6"><a href="http://www.ti.com/product/ads1248">ADS1248</a> 8 channel ADC</td>
+    <td colspan="6"><a href="http://www.ti.com/product/ads1248">ADS1248</a> 8 channel ADC to connect external analogue devices</td>
   </tr>
   <tr>
     <td>Y</td>
