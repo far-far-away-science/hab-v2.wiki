@@ -158,6 +158,16 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
     <td>1.5$</td>
     <td>?</td>
   </tr>
+  <tr>
+    <td colspan="6">ultrasonic temperature sensor</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1</td>
+    <td>analogue to ADS1247 chip on board A</td>
+    <td>1.5$</td>
+    <td>?</td>
+  </tr>
 </table>
 
 # Unused ports
