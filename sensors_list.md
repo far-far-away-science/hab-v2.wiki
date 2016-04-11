@@ -167,7 +167,7 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
 
 # Hardware to be placed
 
-* batteries
+* batteries (6V)
 * ultrasonic temperature sensor (4 GPIO, 5V, GND) [Article](http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry), [Datasheet](http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf)
 * LORA [Option 1](https://www.adafruit.com/product/3079), [Option 2](http://www.ebay.com/itm/Arduino-433MHz-LoRa-SX1278-long-range-RF-wireless-module-DRF1278F-/191279482237?rmvSB=true)
 * balloon popping camera (need to choose parts, etc.)
