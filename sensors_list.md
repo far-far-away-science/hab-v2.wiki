@@ -79,7 +79,6 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
 <table>
   <tr>
     <th>G</th>
-    <th>Board</th>
     <th>Count</th>
     <th width="100%">Interface, MCU Pins(Function)</th>
     <th>Price</th>
@@ -90,7 +89,6 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
   </tr>
   <tr>
     <td></td>
-    <td>B</td>
     <td>1</td>
     <td>SPI, <b>pins to be determined</b></td>
     <td>23$</td>
@@ -101,7 +99,6 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
   </tr>
   <tr>
     <td></td>
-    <td>B</td>
     <td>1</td>
     <td>SPI, <b>pins to be determined</b></td>
     <td>20$</td>
@@ -112,7 +109,6 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
   </tr>
   <tr>
     <td></td>
-    <td>B</td>
     <td>1</td>
     <td>SPI, <b>pins to be determined</b></td>
     <td>12$</td>
@@ -123,7 +119,6 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
   </tr>
   <tr>
     <td></td>
-    <td>B</td>
     <td>3</td>
     <td>analogue to ADS1248 chip on board B</td>
     <td>1.5$</td>
@@ -134,7 +129,6 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
   </tr>
   <tr>
     <td></td>
-    <td>B</td>
     <td>2</td>
     <td>analogue to ADS1248 chip on board B</td>
     <td>?</td>
