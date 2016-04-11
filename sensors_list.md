@@ -36,7 +36,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6">(<a href="https://www.sparkfun.com/products/9045">ADXL345</a> 3-Axis Accelerometer)</td>
+    <td colspan="6"><a href="https://www.sparkfun.com/products/9045">ADXL345</a> 3-Axis Accelerometer</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -47,7 +47,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> payload Humidity/Temperature Sensor)</td>
+    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> payload Humidity/Temperature Sensor</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -58,7 +58,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> external Humidity/Temperature Sensor)</td>
+    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> external Humidity/Temperature Sensor</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -69,7 +69,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6">(<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor)</td>
+    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -80,11 +80,11 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6">(<a href="http://www.ti.com/product/ads1247">ADS1247</a> ADC)</td>
+    <td colspan="6"><a href="http://www.ti.com/product/ads1247">ADS1247</a> ADC</td>
   </tr>
   <tr>
     <td>Y</td>
-    <td></td>
+    <td>B</td>
     <td>1</td>
     <td>SPI, <b>pins to be determined</b></td>
     <td>12$</td>
