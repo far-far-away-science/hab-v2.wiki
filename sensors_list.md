@@ -89,8 +89,8 @@ Confirmed sensors / devices
     <td></td>
     <td>B</td>
     <td>1</td>
-    <td>I2C, <b>pins to be determined</b></td>
-    <td>70$</td>
+    <td>SPI, <b>pins to be determined</b></td>
+    <td>23$</td>
     <td>?</td>
   </tr>
   <tr>
