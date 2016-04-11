@@ -1,6 +1,6 @@
 Confirmed sensors / devices
 
-* [A] com-telemetry MCU board
+* [A] com-telemetry MCU board (will sit on it's side so we don't need to bend wires up and down)
 * [B] no-sun sensors board
 * [C] top of the case sensors board
 
