@@ -160,7 +160,13 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
   </tr>
 </table>
 
-Hardware to be placed:
+# Unused ports
+
+* 1x analogue on board A
+* 3x analogue on board B or 5 if we don't do camera-on detectors
+
+# Hardware to be placed
+
 * batteries
 * ultrasonic temperature sensor [Article](http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry), [Datasheet](http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf)
 * LORA [Option 1](https://www.adafruit.com/product/3079), [Option 2](http://www.ebay.com/itm/Arduino-433MHz-LoRa-SX1278-long-range-RF-wireless-module-DRF1278F-/191279482237?rmvSB=true)
@@ -169,7 +175,3 @@ Hardware to be placed:
   * [parts A](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-photo-detectors-cds-cells/1967023?k=photo+resistor&pv40=31&FV=fff4001e%2Cfff803af&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
   * [parts B](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-photodiodes/1967048?k=photo&pv252=15&pv252=26&pv252=27&FV=fff4001e%2Cfff803c8%2C17840006&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
   * [parts C](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-phototransistors/1967049?k=photo&pv40=110&pv40=72&pv40=26&FV=fff4001e%2Cfff803c9&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
-
-Unused ports:
-* 1x analogue on board A
-* 3x analogue on board B or 5 if we don't do camera-on detectors
