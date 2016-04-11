@@ -3,6 +3,7 @@ Confirmed sensors / devices
 * [A] com-telemetry MCU board (will sit on it's side so we don't need to bend wires up and down)
   * Interfaces to board B
     * SPI to ADS1248 ADC
+    * I2C to Humidity/Temperature and Pressure sensors
 * [B] no-sun sensors board
 * [C] top of the case sensors board
 
