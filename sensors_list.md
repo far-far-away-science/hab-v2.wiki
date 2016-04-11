@@ -1,9 +1,13 @@
 Confirmed sensors / devices
 
 * [A] com-telemetry MCU board (will sit on it's side so we don't need to bend wires up and down)
+  * External connections
+    * GPS antenna in
+    * APRS antenna out
+    * Power in
+    * 3x analogue to temperature sensors (1 at the top, 2 anywhere as they will connect to battery and GPS chip on board A)
   * Interfaces to board B
-    * SPI to ADS1248 ADC
-    * I2C to Humidity/Temperature and Pressure sensors
+    * 3x SPI devices
 * [B] no-sun sensors board
 * [C] top of the case sensors board
 
