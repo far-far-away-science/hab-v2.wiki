@@ -149,8 +149,8 @@ Confirmed sensors / devices
 
 Hardware to be placed:
 * batteries
-* ultrasonic temperature sensor [Article](http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry) [Datasheet](http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf)
-* LORA [Option 1](https://www.adafruit.com/product/3079) [Option 2](http://www.ebay.com/itm/Arduino-433MHz-LoRa-SX1278-long-range-RF-wireless-module-DRF1278F-/191279482237?rmvSB=true)
+* ultrasonic temperature sensor [Article](http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry), [Datasheet](http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf)
+* LORA [Option 1](https://www.adafruit.com/product/3079), [Option 2](http://www.ebay.com/itm/Arduino-433MHz-LoRa-SX1278-long-range-RF-wireless-module-DRF1278F-/191279482237?rmvSB=true)
 * balloon popping camera (need to choose parts, etc.)
 * 2x camera recording sensor possible parts (analogue red-light detectors, might also need opamp):
   * [parts A](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-photo-detectors-cds-cells/1967023?k=photo+resistor&pv40=31&FV=fff4001e%2Cfff803af&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
