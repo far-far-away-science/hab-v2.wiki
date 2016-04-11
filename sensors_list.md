@@ -138,7 +138,7 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
 
 # Board C
 
-Top of the case sensors board. Added to reduce number of wires and simplify assembly.
+Top of the case sensors board. Added to reduce number of wires and simplify assembly. If we don't make balloon popping camera we might not need this board.
 
 <table>
   <tr>
