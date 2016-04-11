@@ -149,7 +149,7 @@ Unused ports:
 * 1x analogue on board A
 * 3x analogue on board B
 
-REFORMAT:
+REFORMAT (archive info and no-go sensors):
 
 Ranges are a ballpark for now (I just filled in something close to what might make sense)
 
