@@ -39,7 +39,7 @@ Confirmed sensors / devices
     <td colspan="6"><a href="https://www.sparkfun.com/products/9045">ADXL345</a> 3-Axis Accelerometer</td>
   </tr>
   <tr>
-    <td>Y</td>
+    <td></td>
     <td>A</td>
     <td>1</td>
     <td><b>SPI or I2C</b>, <b>pins to be determined</b></td>
