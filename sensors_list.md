@@ -57,6 +57,17 @@ Confirmed sensors / devices
     <td>23$</td>
     <td>?</td>
   </tr>
+  </tr>
+    <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> Humidity/Temperature Sensor)</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>C</td>
+    <td>1</td>
+    <td>SPI, <b>pins to be determined</b></td>
+    <td>23$</td>
+    <td>?</td>
+  </tr>
 </table>
 
 Ranges are a ballpark for now (I just filled in something close to what might make sense)
