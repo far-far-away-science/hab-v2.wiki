@@ -53,7 +53,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>A</td>
     <td>1</td>
-    <td>SPI, <b>pins to be determined</b> (also available in I2C but expensive)</td>
+    <td>SPI, <b>pins to be determined</b> (also available in I2C but <a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-021-001S/480-5909-ND/4865116">expensive</a>)</td>
     <td>23$</td>
     <td>?</td>
   </tr>
@@ -86,7 +86,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>B</td>
     <td>1</td>
-    <td>SPI, <b>pins to be determined</b> (also available in I2C but expensive)</td>
+    <td>SPI, <b>pins to be determined</b> (also available in I2C but <a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-021-001S/480-5909-ND/4865116">expensive</a>)</td>
     <td>23$</td>
     <td>?</td>
   </tr>
@@ -113,7 +113,7 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for off-sun copper disc, 2 cameras</td>
+    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for off-sun copper disc and 2 cameras</td>
   </tr>
   <tr>
     <td>Y</td>
