@@ -148,4 +148,4 @@ Hardware to be placed:
 
 Unused ports:
 * 1x analogue on board A
-* 3x analogue on board B
+* 3x analogue on board B or 5 if we don't do camera-on detectors
