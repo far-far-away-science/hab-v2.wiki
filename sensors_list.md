@@ -43,7 +43,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>A</td>
     <td>1</td>
-    <td>SPI, ?pins to be determined?</td>
+    <td>SPI, <font color="red">pins to be determined</font></td>
     <td>20$</td>
     <td>?</td>
   </tr>
