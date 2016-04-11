@@ -138,6 +138,8 @@ Confirmed sensors / devices
 
 Hardware to be placed:
 * ultrasonic temperature sensor
+* LORA
+* balloon popping camera (need to choose parts, etc.)
 
 Unused ports:
 * 1x analogue on board A
