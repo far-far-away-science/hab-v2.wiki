@@ -75,6 +75,8 @@ Confirmed sensors / devices
   </tr>
 </table>
 
+# Board B
+
 <table>
   <tr>
     <th>G</th>
