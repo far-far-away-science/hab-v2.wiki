@@ -31,7 +31,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>A</td>
     <td>1</td>
-    <td>USART1, Copernicus_RXB=PB11(TX), Copernicus_TXB=PB10(RX), GND, +3.3V</td>
+    <td>USART1, GND, +3.3V,<br/>PB11(TX)=Copernicus_RXB,<br/>PB10(RX)=Copernicus_TXB</td>
     <td>45$</td>
     <td>?</td>
   </tr>
