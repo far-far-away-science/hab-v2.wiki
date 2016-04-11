@@ -159,12 +159,13 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6">ultrasonic temperature sensor</td>
+    <td colspan="6">Ultrasonic temperature sensor <a href="http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry">[Article]</a>, <a href="http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf">Datasheet</a>
+</td>
   </tr>
   <tr>
     <td></td>
     <td>1</td>
-    <td>analogue to ADS1247 chip on board A</td>
+    <td>4 GPIO, 5V, GND, <b>pins to be determined</b></td>
     <td>1.5$</td>
     <td>?</td>
   </tr>
@@ -178,9 +179,8 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
 # Hardware to be placed
 
 * batteries (6V)
-* ultrasonic temperature sensor (4 GPIO, 5V, GND) [Article](http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry), [Datasheet](http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf)
-* LORA [Option 1](https://www.adafruit.com/product/3079), [Option 2](http://www.ebay.com/itm/Arduino-433MHz-LoRa-SX1278-long-range-RF-wireless-module-DRF1278F-/191279482237?rmvSB=true)
 * balloon popping camera (need to choose parts, etc.)
+* LORA [Option 1](https://www.adafruit.com/product/3079), [Option 2](http://www.ebay.com/itm/Arduino-433MHz-LoRa-SX1278-long-range-RF-wireless-module-DRF1278F-/191279482237?rmvSB=true)
 * 2x camera recording sensor possible parts (analogue red-light detectors, might also need opamp):
   * [parts A](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-photo-detectors-cds-cells/1967023?k=photo+resistor&pv40=31&FV=fff4001e%2Cfff803af&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
   * [parts B](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-photodiodes/1967048?k=photo&pv252=15&pv252=26&pv252=27&FV=fff4001e%2Cfff803c8%2C17840006&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
