@@ -140,6 +140,10 @@ Hardware to be placed:
 * ultrasonic temperature sensor
 * LORA
 * balloon popping camera (need to choose parts, etc.)
+* 2x camera recording sensor possible parts (analogue red-light detectors, will also need opamp):
+  * ([parts A](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-photo-detectors-cds-cells/1967023?k=photo+resistor&pv40=31&FV=fff4001e%2Cfff803af&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25))
+  * [parts B](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-photodiodes/1967048?k=photo&pv252=15&pv252=26&pv252=27&FV=fff4001e%2Cfff803c8%2C17840006&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
+  * [parts C](http://www.digikey.com/product-search/en/sensors-transducers/optical-sensors-phototransistors/1967049?k=photo&pv40=110&pv40=72&pv40=26&FV=fff4001e%2Cfff803c9&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25)
 
 Unused ports:
 * 1x analogue on board A
