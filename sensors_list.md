@@ -3,10 +3,12 @@ Confirmed sensors / devices
 * [A] com-telemetry MCU board
 * [B] balloon popping board
 * [C] no-sun sensors board
+* [D] sensors without board at the top of the package
 
 <table>
   <tr>
     <th>G</th>
+    <th>Board</th>
     <th>Count</th>
     <th width="100%">Interface, MCU Pins(Function)</th>
     <th>Price</th>
@@ -17,6 +19,7 @@ Confirmed sensors / devices
   </tr>
   <tr>
     <td>Y</td>
+    <td>A</td>
     <td>1</td>
     <td>DAC1, PA4</td>
     <td>$48</td>
@@ -27,6 +30,7 @@ Confirmed sensors / devices
   </tr>
   <tr>
     <td>Y</td>
+    <td>A</td>
     <td>1</td>
     <td>USART1, Copernicus_RXB=PA9(TX), Copernicus_TXB=PA10(RX), GND, +3.3V</td>
     <td>45$</td>
@@ -37,6 +41,7 @@ Confirmed sensors / devices
   </tr>
   <tr>
     <td>Y</td>
+    <td>A</td>
     <td>1</td>
     <td>I2C or SPI, ?Interface and pins to be determined?</td>
     <td>20$</td>
