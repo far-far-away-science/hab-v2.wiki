@@ -20,7 +20,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>A</td>
     <td>1</td>
-    <td>DAC1, PA4</td>
+    <td>DAC1,<br/>PA4</td>
     <td>$48</td>
     <td>?</td>
   </tr>
