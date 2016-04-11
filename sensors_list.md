@@ -1,7 +1,3 @@
-Confirmed sensors / devices
-
-* [C] top of the case sensors board
-
 # Board A
 
 Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up and down). This is a main board which is critical for mission success.
@@ -143,6 +139,20 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
     <td>analogue to ADS1248 chip on board B</td>
     <td>?</td>
     <td>?</td>
+  </tr>
+</table>
+
+# Board C
+
+Top of the case sensors board. Added to reduce number of wires and simplify assembly.
+
+<table>
+  <tr>
+    <th>G</th>
+    <th>Count</th>
+    <th width="100%">Interface, MCU Pins(Function)</th>
+    <th>Price</th>
+    <th>Weight</th>
   </tr>
   <tr>
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for sun-side copper disc</td>
