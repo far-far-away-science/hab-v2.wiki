@@ -53,7 +53,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>A</td>
     <td>1</td>
-    <td>SPI, <b>pins to be determined</b></td>
+    <td>SPI, <b>pins to be determined</b> (also available in I2C but expensive)</td>
     <td>23$</td>
     <td>?</td>
   </tr>
@@ -75,7 +75,7 @@ Confirmed sensors / devices
     <td>Y</td>
     <td>B</td>
     <td>1</td>
-    <td>SPI, <b>pins to be determined</b></td>
+    <td>SPI, <b>pins to be determined</b> (also available in I2C but expensive)</td>
     <td>23$</td>
     <td>?</td>
   </tr>
