@@ -50,7 +50,7 @@ Confirmed sensors / devices
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> payload Humidity/Temperature Sensor</td>
   </tr>
   <tr>
-    <td>Y</td>
+    <td></td>
     <td>A</td>
     <td>1</td>
     <td>SPI, <b>pins to be determined</b> (also available in I2C but <a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-021-001S/480-5909-ND/4865116">expensive</a>)</td>
@@ -61,7 +61,7 @@ Confirmed sensors / devices
     <td colspan="6"><a href="http://www.ti.com/product/ads1247">ADS1247</a> 4 channel ADC to connect internal analogue devices</td>
   </tr>
   <tr>
-    <td>Y</td>
+    <td></td>
     <td>A</td>
     <td>1</td>
     <td>SPI, <b>pins to be determined</b></td>
@@ -72,7 +72,7 @@ Confirmed sensors / devices
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for GPS chip and batteries</td>
   </tr>
   <tr>
-    <td>Y</td>
+    <td></td>
     <td>A</td>
     <td>2</td>
     <td>analogue to ADS1247 chip on board A</td>
@@ -83,7 +83,7 @@ Confirmed sensors / devices
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> external Humidity/Temperature Sensor</td>
   </tr>
   <tr>
-    <td>Y</td>
+    <td></td>
     <td>B</td>
     <td>1</td>
     <td>SPI, <b>pins to be determined</b> (also available in I2C but <a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-021-001S/480-5909-ND/4865116">expensive</a>)</td>
@@ -94,7 +94,7 @@ Confirmed sensors / devices
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor</td>
   </tr>
   <tr>
-    <td>Y</td>
+    <td></td>
     <td>B</td>
     <td>1</td>
     <td><b>I2C or SPI</b>, <b>pins to be determined</b></td>
@@ -105,7 +105,7 @@ Confirmed sensors / devices
     <td colspan="6"><a href="http://www.ti.com/product/ads1248">ADS1248</a> 8 channel ADC to connect external analogue devices</td>
   </tr>
   <tr>
-    <td>Y</td>
+    <td></td>
     <td>B</td>
     <td>1</td>
     <td>SPI, <b>pins to be determined</b></td>
@@ -116,7 +116,7 @@ Confirmed sensors / devices
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for off-sun copper disc and 2 cameras</td>
   </tr>
   <tr>
-    <td>Y</td>
+    <td></td>
     <td>B</td>
     <td>3</td>
     <td>analogue to ADS1248 chip on board B</td>
@@ -127,7 +127,7 @@ Confirmed sensors / devices
     <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for sun-side copper disc</td>
   </tr>
   <tr>
-    <td>Y</td>
+    <td></td>
     <td>C</td>
     <td>1</td>
     <td>analogue to ADS1247 chip on board A</td>
