@@ -136,6 +136,9 @@ Confirmed sensors / devices
   </tr>
 </table>
 
+Unused ports:
+* 1x analogue on board A
+
 REFORMAT:
 
 Ranges are a ballpark for now (I just filled in something close to what might make sense)
