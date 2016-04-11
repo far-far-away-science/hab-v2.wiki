@@ -2,7 +2,7 @@ Confirmed sensors / devices
 
 * [A] com-telemetry MCU board
 * [B] no-sun sensors board
-* [C] sensors without board at the top of the package
+* [C] top of the case sensors board
 
 <table>
   <tr>
