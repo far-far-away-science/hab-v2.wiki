@@ -138,6 +138,7 @@ Confirmed sensors / devices
 
 Unused ports:
 * 1x analogue on board A
+* 3x analogue on board B
 
 REFORMAT:
 
@@ -145,14 +146,6 @@ Ranges are a ballpark for now (I just filled in something close to what might ma
 
 |G| Count | Interface        | Range        | Price | Description |
 |:-:|------:|:----------------:|:------------:|------:|:------------|
-|| >= 2x | ?                | -60C...+60C  || outside ambient temperature sensors |
-||    1x | ?                | -60C...+130C || inside the package ambient temperature sensors |
-|| >= 2x | ?                | -60C...+130C || contact temperature sensors in contact with metal foil exposed to the sun and hidden from the sun |
-||     ? | ?                | -50C...+130C || contact temperature sensor for the battery |
-||     1 | ?                | -50C...+130C || contact temperature sensor for GPS chip |
-||     1 | ?                | -50C...+130C || contact temperature sensor for GPS antenna |
-||     ? | ?                | -50C...+130C || contact temperature sensor for cameras |
-||     ? | Built in         | N/A          || built in MCU temperature sensors |
 ||     1 | 4x GPIO + interrupts | -40..85C [datasheet](http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf)  | ~ $25-50 for left parts? (ultrasonic transducer already available)| ultrasonic temperature sensor. See this [article](http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry) from Jim Williams
 ||     1 | I2C of SPI       | -10...65C    | $190 | thermal vision camera [LIST1](http://www.digikey.com/product-search/en/sensors-transducers/image-sensors-camera/1966754?k=&pv183=7900&FV=fff4001e%2Cfff802a2&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=1&quantity=0&ptm=0&fid=0&pageSize=25) |
 ||     2 | N/A              | N/A          || panorama cameras (GoPro 2 or similar) |
