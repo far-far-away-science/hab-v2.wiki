@@ -46,6 +46,7 @@ Confirmed sensors / devices
     <td>20$</td>
     <td>?</td>
   </tr>
+  <tr>
     <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> Humidity/Temperature Sensor)</td>
   </tr>
   <tr>
@@ -56,7 +57,7 @@ Confirmed sensors / devices
     <td>23$</td>
     <td>?</td>
   </tr>
-  </tr>
+  <tr>
     <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> Humidity/Temperature Sensor)</td>
   </tr>
   <tr>
