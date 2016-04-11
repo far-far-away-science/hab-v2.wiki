@@ -112,6 +112,17 @@ Confirmed sensors / devices
     <td>12$</td>
     <td>?</td>
   </tr>
+  <tr>
+    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for off-sun copper disc, 2 cameras</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>B</td>
+    <td>3</td>
+    <td>analogue to ADS1248 chip</td>
+    <td>1.5$</td>
+    <td>?</td>
+  </tr>
 </table>
 
 REFORMAT:
