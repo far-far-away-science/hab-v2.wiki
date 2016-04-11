@@ -1,5 +1,9 @@
 Confirmed sensors / devices
 
+* [A] com-telemetry MCU board
+* [B] balloon popping board
+* [C] no-sun sensors board
+
 <table>
   <tr>
     <th>G</th>
