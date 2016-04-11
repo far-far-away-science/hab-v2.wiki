@@ -36,17 +36,6 @@ Confirmed sensors / devices
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor)</td>
-  </tr>
-  <tr>
-    <td>Y</td>
-    <td>A</td>
-    <td>1</td>
-    <td>SPI, <b>pins to be determined</b></td>
-    <td>20$</td>
-    <td>?</td>
-  </tr>
-  <tr>
     <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> Humidity/Temperature Sensor)</td>
   </tr>
   <tr>
@@ -66,6 +55,17 @@ Confirmed sensors / devices
     <td>1</td>
     <td>SPI, <b>pins to be determined</b></td>
     <td>23$</td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td colspan="5">(<a href="http://www.digikey.com/product-detail/en/te-connectivity-measurement-specialties/MS580301BA01-00/223-1623-5-ND/5277628">MS5803-01BA</a> Pressure Sensor)</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>B</td>
+    <td>1</td>
+    <td>SPI, <b>pins to be determined</b></td>
+    <td>20$</td>
     <td>?</td>
   </tr>
 </table>
