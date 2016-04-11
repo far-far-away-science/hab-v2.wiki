@@ -137,6 +137,7 @@ Confirmed sensors / devices
 </table>
 
 Hardware to be placed:
+* batteries
 * ultrasonic temperature sensor
 * LORA
 * balloon popping camera (need to choose parts, etc.)
