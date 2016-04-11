@@ -153,7 +153,6 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
   </tr>
   <tr>
     <td></td>
-    <td>C</td>
     <td>1</td>
     <td>analogue to ADS1247 chip on board A</td>
     <td>1.5$</td>
