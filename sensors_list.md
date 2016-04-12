@@ -166,7 +166,7 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
     <td></td>
     <td>1</td>
     <td>4 GPIO, 5V, GND, <b>pins to be determined</b></td>
-    <td>1.5$</td>
+    <td>50$</td>
     <td>?</td>
   </tr>
 </table>
