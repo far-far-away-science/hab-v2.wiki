@@ -176,7 +176,7 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
 * 1x analogue on board A
 * 3x analogue on board B or 5 if we don't do camera-on detectors
 
-# Hardware to be placed
+# Hardware to be placed or without ownership
 
 * batteries (6V)
 * balloon popping camera (need to choose parts, etc.)
