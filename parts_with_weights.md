@@ -17,7 +17,7 @@
 
 | case part                               | count | weight |
 |:----------------------------------------|------:|-------:|
-| beam v1                                 |       | 40 gr  |
+| beam v1                                 | x6    | 40 gr  |
 | beam v2                                 | x6    | 43 gr  |
 | bottom discs                            | x4    | 108 gr |
 | skirt                                   |       | 125 gr |
