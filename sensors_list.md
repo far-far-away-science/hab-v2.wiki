@@ -159,7 +159,7 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6">Ultrasonic temperature sensor <a href="http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry">[Article]</a>, <a href="http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf">Datasheet</a>
+    <td colspan="6">Ultrasonic temperature sensor <a href="http://www.edn.com/design/analog/4369636/An-introduction-to-acoustic-thermometry">Article</a>, <a href="http://www.senscomp.com/pdfs/series-600-instrument-grade-sensor.pdf">Datasheet</a>
 </td>
   </tr>
   <tr>
