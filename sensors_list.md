@@ -21,12 +21,22 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
-    <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for GPS chip and batteries</td>
+    <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for batteries</td>
   </tr>
   <tr>
     <td></td>
     <td>2</td>
-    <td>ADC, PA6</b></td>
+    <td>ADC, PA6</td>
+    <td>1.5$</td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for GPS chip </td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1</td>
+    <td>ADC, <b>(pins to be determined)</b></td>
     <td>1.5$</td>
     <td>?</td>
   </tr>
