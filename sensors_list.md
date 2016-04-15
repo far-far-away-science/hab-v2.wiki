@@ -23,7 +23,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td>Y</td>
-    <td>ADC_IN5, PA5</td>
+    <td>PA5 (ADC_IN5)</td>
     <td>N/A</td>
     <td>N/A</td>
   </tr>
@@ -32,7 +32,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td></td>
-    <td>ADC_IN6, PA6</td>
+    <td>PA6 (ADC_IN6)</td>
     <td>1.5$</td>
     <td>?</td>
   </tr>
@@ -41,7 +41,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td></td>
-    <td>ADC_IN2, PA2</td>
+    <td>PA2 (ADC_IN2)</td>
     <td>1.5$</td>
     <td>?</td>
   </tr>
@@ -50,7 +50,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td>Y</td>
-    <td>DAC_OUT1, PA4</td>
+    <td>PA4 (DAC_OUT1)</td>
     <td>$48</td>
     <td>?</td>
   </tr>
