@@ -125,7 +125,7 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for off-sun copper disc and 2 cameras</td>
+    <td colspan="6"><a href="http://www.omega.com/section/thermocouples.html">Pick thermocouple</a> analogue temperature sensor for off-sun copper disc</td>
   </tr>
   <tr>
     <td></td>
@@ -142,6 +142,16 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
     <td>2</td>
     <td>analogue to ADS1248 chip on board B</td>
     <td>?</td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td colspan="6"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for camera temperatures</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2</td>
+    <td>ADC <b>(pins to be determined)</b></td>
+    <td>1.5$</td>
     <td>?</td>
   </tr>
 </table>
