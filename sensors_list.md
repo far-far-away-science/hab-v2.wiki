@@ -83,7 +83,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
 </table>
 
-* Make holes for remaining:
+* Make holes for remaining (low priority):
   * 1x SPI
   * 1x I2C
   * some ADC
