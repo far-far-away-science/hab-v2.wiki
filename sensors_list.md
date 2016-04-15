@@ -140,7 +140,7 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
   <tr>
     <td></td>
     <td>2</td>
-    <td>analogue to ADS1248 chip on board B</td>
+    <td>ADC <b>(pins to be determined)</td>
     <td>?</td>
     <td>?</td>
   </tr>
