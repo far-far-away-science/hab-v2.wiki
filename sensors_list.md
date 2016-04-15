@@ -61,22 +61,12 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5"><a href="http://www.ti.com/product/ads1247">ADS1247</a> 4 channel ADC to connect internal analogue devices</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>1</td>
-    <td>SPI, <b>pins to be determined</b></td>
-    <td>12$</td>
-    <td>?</td>
-  </tr>
-  <tr>
     <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for GPS chip and batteries</td>
   </tr>
   <tr>
     <td></td>
     <td>2</td>
-    <td>analogue to ADS1247 chip on board A</td>
+    <td>ADC <b>(pins to be determined)</b></td>
     <td>1.5$</td>
     <td>?</td>
   </tr>
