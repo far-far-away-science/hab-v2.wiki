@@ -21,6 +21,16 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
+    <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for GPS chip and batteries</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>2</td>
+    <td>ADC PA6</b></td>
+    <td>1.5$</td>
+    <td>?</td>
+  </tr>
+  <tr>
     <td colspan="5">APRS audio out (connects to filter and then <a href="http://www.radiometrix.com/content/hx1">HX1</a>, shop is <a href="http://www.lemosint.com/radiometrix/vhf.php">here</a>)</td>
   </tr>
   <tr>
@@ -58,16 +68,6 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>1</td>
     <td>SPI, <b>pins to be determined</b> (also available in I2C but <a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-021-001S/480-5909-ND/4865116">expensive</a>)</td>
     <td>23$</td>
-    <td>?</td>
-  </tr>
-  <tr>
-    <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for GPS chip and batteries</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>2</td>
-    <td>ADC <b>(pins to be determined)</b></td>
-    <td>1.5$</td>
     <td>?</td>
   </tr>
 </table>
