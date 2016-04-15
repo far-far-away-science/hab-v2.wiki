@@ -56,7 +56,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   <tr>
     <td>Y</td>
     <td>1</td>
-    <td><b>LPUART1:</b><br/>GND,<br/>+3.3V,<br/>PB11(TX)=Copernicus_RXB,<br/>PB10(RX)=Copernicus_TXB</td>
+    <td><b>LPUART1:</b><br/>GND,<br/>+3.3V,<br/>PB11(TX)=Copernicus_RXB,<br/>PB10(RX)=Copernicus_TXB,<b>ENABLED/DISABLE PIN></b></td>
     <td>45$</td>
     <td>?</td>
   </tr>
