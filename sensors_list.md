@@ -11,6 +11,16 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <th>Weight</th>
   </tr>
   <tr>
+    <td colspan="5">Battery voltage</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>1</td>
+    <td>ADC, <b>pins to be determined</b></td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
     <td colspan="5">APRS audio out (connects to filter and then <a href="http://www.radiometrix.com/content/hx1">HX1</a>, shop is <a href="http://www.lemosint.com/radiometrix/vhf.php">here</a>)</td>
   </tr>
   <tr>
