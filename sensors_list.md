@@ -59,7 +59,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td>Y</td>
-    <td><b>LPUART1:</b><br/>GND,<br/>+3.3V,<br/>PB11(TX) = Copernicus_RXB,<br/>PB10(RX) = Copernicus_TXB,<br/>PB2 = Copernicus_XSTANDBY,<br/>Copernicus_TXA make a hole for programming,<br/>Copernicus_RXA make a hole for programming</td>
+    <td><b>LPUART1:</b><br/>GND,<br/>+3.3V,<br/>PB11 (TX) = Copernicus_RXB,<br/>PB10 (RX) = Copernicus_TXB,<br/>PB2 = Copernicus_XSTANDBY,<br/>Copernicus_TXA make a hole for programming,<br/>Copernicus_RXA make a hole for programming</td>
     <td>45$</td>
     <td>?</td>
   </tr>
@@ -77,7 +77,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td></td>
-    <td><b>SPI:</b><br/>PB2 (CS),<br/>PB3 (SCK),<br/>PB4 (MISO),<br/>PB5 (MOSI)</td>
+    <td><b>SPI:</b><br/>PB2 (CS),<br/>PB3 (SPI1_SCK),<br/>PB4 (SPI1_MISO),<br/>PB5 (SPI1_MOSI)</td>
     <td>23$</td>
     <td>?</td>
   </tr>
