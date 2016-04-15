@@ -46,7 +46,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   <tr>
     <td>Y</td>
     <td>1</td>
-    <td>DAC1, PA4</td>
+    <td>DAC, PA4</td>
     <td>$48</td>
     <td>?</td>
   </tr>
