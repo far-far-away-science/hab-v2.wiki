@@ -70,16 +70,6 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>1.5$</td>
     <td>?</td>
   </tr>
-  <tr>
-    <td colspan="5">LORA recovery module (need to get a team to work on it)</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>1</td>
-    <td>SPI</td>
-    <td>?</td>
-    <td>?</td>
-  </tr>
 </table>
 
 # Board B
@@ -187,6 +177,16 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
     <td>1</td>
     <td>4 GPIO, 5V, GND, <b>pins to be determined</b></td>
     <td>50$</td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td colspan="5">LORA recovery module (need to get a team to work on it)</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>1</td>
+    <td>SPI</td>
+    <td>?</td>
     <td>?</td>
   </tr>
 </table>
