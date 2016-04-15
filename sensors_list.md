@@ -76,7 +76,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   <tr>
     <td></td>
     <td>1</td>
-    <td>SPI, <b>pins to be determined</b> (also available in I2C but <a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-021-001S/480-5909-ND/4865116">expensive</a>)</td>
+    <td><b>SPI:</b><br/>PB2 (CS),<br/>PB3 (SCK),<br/>PB4 (MISO),<br/>PB5 (MOSI)</td>
     <td>23$</td>
     <td>?</td>
   </tr>
