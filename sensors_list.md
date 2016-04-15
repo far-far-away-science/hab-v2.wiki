@@ -82,6 +82,14 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
 </table>
 
+* Make holes for remaining:
+  * 1x SPI
+  * 1x I2C
+  * some ADC
+  * 3.3V
+  * 5.0V
+  * GND
+
 # Board B
 
 No-sun sensors board. This board is created to simplify assembly and reduce number of wires.
