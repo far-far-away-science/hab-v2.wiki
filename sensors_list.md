@@ -16,7 +16,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   <tr>
     <td>Y</td>
     <td>1</td>
-    <td>ADC, <b>pins to be determined</b></td>
+    <td>ADC, PA5</td>
     <td>N/A</td>
     <td>N/A</td>
   </tr>
