@@ -32,7 +32,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td></td>
-    <td>ADC, <b>(---&gt; pins to be determined)</b></td>
+    <td>ADC, PA2</td>
     <td>1.5$</td>
     <td>?</td>
   </tr>
