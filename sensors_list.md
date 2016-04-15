@@ -66,7 +66,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   <tr>
     <td></td>
     <td>1</td>
-    <td>I2C, PB8 (SCL), PB9 (SDA)</td>
+    <td>I2C,<br/>PB8 (SCL),<br/>PB9 (SDA)</td>
     <td>10$</td>
     <td>?</td>
   </tr>
