@@ -56,7 +56,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   <tr>
     <td>Y</td>
     <td>1</td>
-    <td><b>LPUART1:</b><br/>GND,<br/>+3.3V,<br/>PB11(TX)=Copernicus_RXB,<br/>PB10(RX)=Copernicus_TXB,<br/>XSTANDBY <b>(---&gt; pins to be determined)</b>,<br/>Copernicus_TXA make a hole for programming,<br/>Copernicus_RXA make a hole for programming</td>
+    <td><b>LPUART1:</b><br/>GND,<br/>+3.3V,<br/>PB11(TX)=Copernicus_RXB,<br/>PB10(RX)=Copernicus_TXB,<br/><b>(---&gt; pins to be determined)</b>=Copernicus_XSTANDBY,<br/>Copernicus_TXA make a hole for programming,<br/>Copernicus_RXA make a hole for programming</td>
     <td>45$</td>
     <td>?</td>
   </tr>
