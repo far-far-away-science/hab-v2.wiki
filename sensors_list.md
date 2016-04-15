@@ -10,6 +10,15 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <th>Weight</th>
   </tr>
   <tr>
+    <td colspan="5">STM32 temperature</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>ADC_IN18</td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
     <td colspan="5">Battery voltage</td>
   </tr>
   <tr>
