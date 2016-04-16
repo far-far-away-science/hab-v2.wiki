@@ -3,7 +3,8 @@
 * Budget 1'600 gr (max 1'800 gr)
   * 195 gr 1x GoPro 4
   * 215 gr 1x GoPro 2
-* 1'190 gr Remaining
+  * 105 gr 6x AA Ultimate Lithium in a case
+* 1'085 gr Remaining
 
 # Hardware weights
 
