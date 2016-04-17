@@ -95,7 +95,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td>Y</td>
-    <td><b>LPUART1:</b><br/>GND,<br/>+3.3V,<br/>PB11 (TX) = Copernicus_RXB,<br/>PB10 (RX) = Copernicus_TXB,<br/>PB2 = Copernicus_XSTANDBY,<br/>Copernicus_TXA make a hole for programming,<br/>Copernicus_RXA make a hole for programming</td>
+    <td><b>LPUART1:</b><br/>PB11 (TX) = Copernicus_RXB,<br/>PB10 (RX) = Copernicus_TXB,<br/>PB2 = Copernicus_XSTANDBY,<br/>Copernicus_TXA make a hole for programming,<br/>Copernicus_RXA make a hole for programming</td>
     <td>45$</td>
     <td>?</td>
   </tr>
@@ -104,7 +104,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td></td>
-    <td><b>I2C:</b><br/>GND,<br/>+3.3V,<br/>PB8 (I2C1_SCL),<br/>PB9 (I2C1_SDA)</td>
+    <td><b>I2C:</b><br/>PB8 (I2C1_SCL),<br/>PB9 (I2C1_SDA)</td>
     <td>10$</td>
     <td>?</td>
   </tr>
