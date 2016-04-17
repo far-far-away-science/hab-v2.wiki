@@ -32,7 +32,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td>Y</td>
-    <td>PA7 (?)</td>
+    <td>PA7</td>
     <td>N/A</td>
     <td>N/A</td>
   </tr>
@@ -41,7 +41,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td>Y</td>
-    <td>PB0 (?)</td>
+    <td>PB0</td>
     <td>N/A</td>
     <td>N/A</td>
   </tr>
@@ -50,7 +50,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td>Y</td>
-    <td>PB1 (?)</td>
+    <td>PB1</td>
     <td>N/A</td>
     <td>N/A</td>
   </tr>
@@ -59,7 +59,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td>Y</td>
-    <td>PB06 (?) = A0,<br/>PB07 (?) = A1,<br/>PB12 (?) = A2,<br/>PA15 (CS),<br/>PB3 (SPI1_SCK),<br/>PB4 (SPI1_MISO),<br/>PB5 (SPI1_MOSI)</td>
+    <td>PB06 = A0,<br/>PB07 = A1,<br/>PB12 = A2,<br/>PA15 (CS),<br/>PB3 (SPI1_SCK),<br/>PB4 (SPI1_MISO),<br/>PB5 (SPI1_MOSI)</td>
     <td>?</td>
     <td>?</td>
   </tr>
