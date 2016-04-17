@@ -55,7 +55,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
-    <td colspan="5">Decoder Latch 74HC137</td>
+    <td colspan="5">Decoder Latch <a href="http://www.digikey.com/product-search/en?keywords=74HC137">74HC137</a></td>
   </tr>
   <tr>
     <td>Y</td>
