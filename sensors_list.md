@@ -55,6 +55,15 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
+    <td colspan="5">Decoder Latch 74HC137</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>PB6(?) = A0,<br/>PB7(?) = A1,<br/>PB12(?) = A2</td>
+    <td>?</td>
+    <td>?</td>
+  </tr>
+  <tr>
     <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for batteries</td>
   </tr>
   <tr>
