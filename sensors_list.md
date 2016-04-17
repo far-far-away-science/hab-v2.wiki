@@ -28,6 +28,33 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
+    <td colspan="5">Red LED</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>PA7 (?)</td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td colspan="5">Green LED</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>PB0 (?)</td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td colspan="5">Blue LED</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>PB1 (?)</td>
+    <td>N/A</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
     <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for batteries</td>
   </tr>
   <tr>
