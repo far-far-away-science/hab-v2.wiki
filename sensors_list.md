@@ -82,11 +82,20 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">APRS audio out (connects to filter and then <a href="http://www.radiometrix.com/content/hx1">HX1</a>, shop is <a href="http://www.lemosint.com/radiometrix/vhf.php">here</a>)</td>
+    <td colspan="5">APRS audio out, connects to filter and then to HX1</td>
   </tr>
   <tr>
     <td>Y</td>
     <td>PA04 (DAC_OUT1)</td>
+    <td>?</td>
+    <td>?</td>
+  </tr>
+  <tr>
+    <td colspan="5">HX1 enable/disable (<a href="http://www.radiometrix.com/content/hx1">HX1</a>, shop is <a href="http://www.lemosint.com/radiometrix/vhf.php">here</a>)</td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>PA03</td>
     <td>$48</td>
     <td>?</td>
   </tr>
