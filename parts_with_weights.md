@@ -14,7 +14,7 @@
 * GoPro 2 + SD card + Extra Battery in housing
   * 215 gr
   * 190 minutes of recording on battery life time in 1080p, recording occupies < 64GB
-* Old case weight (by parts)
+* Old case weight (by parts), material Foamular 150 2"
 
 | case part                               | count | weight |
 |:----------------------------------------|------:|-------:|
