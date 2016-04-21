@@ -126,6 +126,9 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>23$</td>
     <td>?</td>
   </tr>
+  <tr>
+    <td colspan="5>SD card <b>TODO</b></td>
+  </tr>
 </table>
 
 * Make holes for remaining (low priority):
