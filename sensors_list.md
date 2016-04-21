@@ -10,7 +10,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <th>Weight</th>
   </tr>
   <tr>
-    <td colspan="5">STM32 temperature</td>
+    <td colspan="4">STM32 temperature</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -19,7 +19,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
-    <td colspan="5">Battery voltage</td>
+    <td colspan="4">Battery voltage</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -28,7 +28,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
-    <td colspan="5">Red LED</td>
+    <td colspan="4">Red LED</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -37,7 +37,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
-    <td colspan="5">Green LED</td>
+    <td colspan="4">Green LED</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -46,7 +46,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
-    <td colspan="5">Blue LED</td>
+    <td colspan="4">Blue LED</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -55,7 +55,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>N/A</td>
   </tr>
   <tr>
-    <td colspan="5">Decoder Latch <a href="http://www.digikey.com/product-search/en?keywords=74HC137">74HC137</a></td>
+    <td colspan="4">Decoder Latch <a href="http://www.digikey.com/product-search/en?keywords=74HC137">74HC137</a></td>
   </tr>
   <tr>
     <td>Y</td>
@@ -64,7 +64,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for batteries</td>
+    <td colspan="4"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for batteries</td>
   </tr>
   <tr>
     <td></td>
@@ -73,7 +73,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for GPS chip </td>
+    <td colspan="4"><a href="http://www.digikey.com/product-detail/en/texas-instruments/LM94022BIMG%2FNOPB/LM94022BIMG%2FNOPBCT-ND/808023">LM94022/Q</a> analogue temperature sensors for GPS chip </td>
   </tr>
   <tr>
     <td></td>
@@ -82,7 +82,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">APRS audio out, connects to filter and then to HX1</td>
+    <td colspan="4">APRS audio out, connects to filter and then to HX1</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -91,7 +91,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">HX1 enable/disable (<a href="http://www.radiometrix.com/content/hx1">HX1</a>, shop is <a href="http://www.lemosint.com/radiometrix/vhf.php">here</a>)</td>
+    <td colspan="4">HX1 enable/disable (<a href="http://www.radiometrix.com/content/hx1">HX1</a>, shop is <a href="http://www.lemosint.com/radiometrix/vhf.php">here</a>)</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -100,7 +100,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5">Copernicus 2 GPS (<a href="https://www.sparkfun.com/products/10922">Chip</a>, <a href="https://www.sparkfun.com/products/11858">Breakout board</a>, <a href="https://www.sparkfun.com/products/177">antenna</a>)</td>
+    <td colspan="4">Copernicus 2 GPS (<a href="https://www.sparkfun.com/products/10922">Chip</a>, <a href="https://www.sparkfun.com/products/11858">Breakout board</a>, <a href="https://www.sparkfun.com/products/177">antenna</a>)</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -109,7 +109,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5"><a href="https://www.sparkfun.com/products/9045">ADXL345</a> 3-Axis Accelerometer</td>
+    <td colspan="4"><a href="https://www.sparkfun.com/products/9045">ADXL345</a> 3-Axis Accelerometer</td>
   </tr>
   <tr>
     <td></td>
@@ -118,13 +118,16 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="5"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> payload Humidity/Temperature Sensor</td>
+    <td colspan="4"><a href="http://www.digikey.com/product-detail/en/honeywell-sensing-and-productivity-solutions/HIH9131-000-001/480-5707-1-ND/4291623">HIH9000 Series</a> payload Humidity/Temperature Sensor</td>
   </tr>
   <tr>
     <td></td>
     <td><b>SPI:</b><br/>PB02 (CS),<br/>PB03 (SPI1_SCK),<br/>PB04 (SPI1_MISO),<br/>PB05 (SPI1_MOSI)</td>
     <td>23$</td>
     <td>?</td>
+  </tr>
+  <tr>
+    <td colspan="4">SD card <b>TODO</b></td>
   </tr>
 </table>
 
