@@ -1,5 +1,10 @@
 Welcome to the hab-v2 wiki!
 
+* [Diary 2015-04-14](diary_2015_04_14)
+* [Diary 2015-04-21](diary_2015_04_21)
+
+***
+
 * [Environment setup](environment_setup)
 * [Compiling and running](compiling_and_running)
 * [Development hardware list](development_hardware_list)
