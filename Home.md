@@ -1,7 +1,7 @@
 Welcome to the hab-v2 wiki!
 
-* [Diary 2015-04-14](diary_2015_04_14)
-* [Diary 2015-04-21](diary_2015_04_21)
+* [Diary 2015-04-14 (overall case design)](diary_2015_04_14)
+* [Diary 2015-04-21 (fight to lower center of mass)](diary_2015_04_21)
 
 ***
 
