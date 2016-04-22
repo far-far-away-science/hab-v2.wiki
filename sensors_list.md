@@ -136,7 +136,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="4"><a href="http://www.digikey.com/product-detail/en/semtech-corporation/SX1278IMLTRT/SX1278IMLTRTCT-ND/5226787">LORA SX1278IMLTRT</a></td>
+    <td colspan="4">LORA <a href="http://www.digikey.com/product-detail/en/semtech-corporation/SX1278IMLTRT/SX1278IMLTRTCT-ND/5226787">SX1278IMLTRT</a></td>
   </tr>
   <tr>
     <td></td>
