@@ -127,7 +127,13 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="4">SD card <b>TODO</b></td>
+    <td colspan="4">SD card</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td><b>SPI:</b><br/>Y0 on 74HC137 latch,<br/>PB03 (SPI1_SCK),<br/>PB04 (SPI1_MISO),<br/>PB05 (SPI1_MOSI)</td>
+    <td>?</td>
+    <td>?</td>
   </tr>
 </table>
 
