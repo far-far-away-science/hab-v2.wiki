@@ -135,6 +135,15 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
     <td>?</td>
   </tr>
+  <tr>
+    <td colspan="4">LORA</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td><b>SPI:</b><br/>Y1 on 74HC137 latch,<br/>PB03 (SPI1_SCK),<br/>PB04 (SPI1_MISO),<br/>PB05 (SPI1_MOSI)</td>
+    <td>?</td>
+    <td>?</td>
+  </tr>
 </table>
 
 * Make holes for remaining (low priority):
