@@ -271,6 +271,9 @@ Top of the case sensors board. Added to reduce number of wires and simplify asse
     <td>?</td>
     <td>?</td>
   </tr>
+  <tr>
+    <td colspan="5">Solar panel</td>
+  </tr>
 </table>
 
 # Unused ports
