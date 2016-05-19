@@ -1,7 +1,8 @@
 Welcome to the hab-v2 wiki!
 
-* [Diary 2015-04-14 (overall case design)](diary_2015_04_14)
-* [Diary 2015-04-21 (fight to lower center of mass)](diary_2015_04_21)
+* [Diary 2016-04-14 (overall case design)](diary_2015_04_14)
+* [Diary 2016-04-21 (fight to lower center of mass)](diary_2015_04_21)
+* [Diary 2016-05-19 (Timothy made some progress on final case)](diary_2016_05_19)
 
 ***
 
