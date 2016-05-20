@@ -144,6 +144,15 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>7$</td>
     <td>?</td>
   </tr>
+  <tr>
+    <td colspan="4">Camera recording sensors TBD</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>PA02 (ADC_IN02)</td>
+    <td>?</td>
+    <td>?</td>
+  </tr>
 </table>
 
 * Make holes for remaining (low priority):
@@ -203,16 +212,6 @@ No-sun sensors board. This board is created to simplify assembly and reduce numb
     <td></td>
     <td>1</td>
     <td>analogue to ADS1248 chip on board B</td>
-    <td>?</td>
-    <td>?</td>
-  </tr>
-  <tr>
-    <td colspan="6">Camera recording sensors <b>TBD</b></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>2</td>
-    <td>ADC <b>(pins to be determined)</td>
     <td>?</td>
     <td>?</td>
   </tr>
