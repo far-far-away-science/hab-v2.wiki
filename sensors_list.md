@@ -122,7 +122,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
   </tr>
   <tr>
     <td></td>
-    <td><b>SPI:</b><br/>PB02 (CS),<br/>PB03 (SPI1_SCK),<br/>PB04 (SPI1_MISO),<br/>PB05 (SPI1_MOSI)</td>
+    <td><b>SPI:</b><br/>Y2 on 74HC137 latch,<br/>PB03 (SPI1_SCK),<br/>PB04 (SPI1_MISO),<br/>PB05 (SPI1_MOSI)</td>
     <td>23$</td>
     <td>?</td>
   </tr>
