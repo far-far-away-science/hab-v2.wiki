@@ -4,7 +4,7 @@ Welcome to the hab-v2 wiki!
 * [Diary 2016-04-21 (fight to lower center of mass)](diary_2016_04_21)
 * [Diary 2016-05-19 (Timothy made some progress on final case)](diary_2016_05_19)
 * [Diary 2016-05-20 (DAC is up and running, but code needs some optimization)](diary_2016_05_20)
-* [Diary 2016-05-26 (New case progress by Timothy](diary_2016_05_26)
+* [Diary 2016-05-26 (New case progress by Timothy)](diary_2016_05_26)
 
 ***
 
