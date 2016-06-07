@@ -1,5 +1,7 @@
 Welcome to the hab-v2 wiki!
 
+Follow us on [https://www.facebook.com/ffascience/](facebook) and [https://twitter.com/ffa_science](twitter).
+
 * [Diary](diary)
 
 ***
