@@ -4,6 +4,9 @@
   * 195 gr 1x GoPro 4
   * 215 gr 1x GoPro 2
   * 105 gr 6x AA Ultimate Lithium in a case
+  * case
+    * 235 gr (variant a)
+    * 275 gr (variant b)
 * 1'085 gr Remaining
 
 # Hardware weights
