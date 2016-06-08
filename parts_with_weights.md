@@ -7,7 +7,7 @@
   * case
     * 235 gr (variant a)
     * 275 gr (variant b)
-* 1'085 gr Remaining
+* 810 gr Remaining
 
 # Hardware weights
 
