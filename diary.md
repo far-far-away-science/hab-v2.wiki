@@ -5,3 +5,4 @@
 * [Diary 2016-05-26 (New case progress by Timothy)](diary_2016_05_26)
 * [Diary 2016-06-02 (Timothy almost done with the drogue parachute)](diary_2016_06_02)
 * [Diary 2016-06-05 (Added filters for AFSK signal, and successfully received it on my radio)](diary_2016_06_05)
+* [Diary 2016-06-19 (Refined AFSK signal generator)](diary_2016_06_19)
