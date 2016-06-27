@@ -154,7 +154,7 @@ Com-telemetry MCU board (will sit on it's side so we don't need to bend wires up
     <td>?</td>
   </tr>
   <tr>
-    <td colspan="4">Solar panel sensor TBD</td>
+    <td colspan="4">GoPro2 camera recording sensor TBD</td>
   </tr>
   <tr>
     <td></td>
