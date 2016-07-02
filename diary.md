@@ -7,3 +7,4 @@
 * [Diary 2016-06-05 (Added filters for AFSK signal, and successfully received it on my radio)](diary_2016_06_05)
 * [Diary 2016-06-19 (Refined AFSK signal generator)](diary_2016_06_19)
 * [Diary 2016-06-23 (Stephen added PCB for both boards. Woo hoo!)](diary_2016_06_23)
+* [Diary 2016-07-01 (Added tests traces, makes writing test so much easier, should have done ages ago.)](diary_2016_07_01)
