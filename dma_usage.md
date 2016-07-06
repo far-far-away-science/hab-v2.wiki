@@ -21,9 +21,9 @@
     <td>VH</td>
   </tr>
   <tr>
-    <td>Read accelerometer data (ADC1, RX)</td>
+    <td>Read accelerometer data (I2C1, RX)</td>
     <td>1</td>
-    <td>3</td>
+    <td>7</td>
     <td>6</td>
     <td>H</td>
   </tr>
