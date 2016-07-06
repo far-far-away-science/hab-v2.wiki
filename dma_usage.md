@@ -23,6 +23,13 @@
   <tr>
     <td>Read accelerometer data (I2C1, RX)</td>
     <td>1</td>
+    <td>6</td>
+    <td>6</td>
+    <td>M</td>
+  </tr>
+  <tr>
+    <td>Read accelerometer data (I2C1, RX)</td>
+    <td>1</td>
     <td>7</td>
     <td>6</td>
     <td>M</td>
