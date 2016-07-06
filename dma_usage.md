@@ -25,6 +25,6 @@
     <td>1</td>
     <td>7</td>
     <td>6</td>
-    <td>VH</td>
+    <td>H</td>
   </tr>
 </table>
