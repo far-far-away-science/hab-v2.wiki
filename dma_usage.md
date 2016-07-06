@@ -16,7 +16,7 @@ Used to run telemetry code:
     <td>VH</td>
   </tr>
   <tr>
-    <td>Accelerometer (I2C1, RX)</td>
+    <td>Accelerometer (I2C1, TX)</td>
     <td>1</td>
     <td>6</td>
     <td>6</td>
