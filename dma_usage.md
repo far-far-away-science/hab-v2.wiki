@@ -9,7 +9,7 @@
   <tr>
     <td>Trace USART2 TX</td>
     <td>1</td>
-    <td>7</td>
+    <td>4</td>
     <td>4</td>
     <td>L</td>
   </tr>
