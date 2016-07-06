@@ -25,7 +25,7 @@
     <td>1</td>
     <td>7</td>
     <td>6</td>
-    <td>H</td>
+    <td>M</td>
   </tr>
   <tr>
     <td>Write to SD card (SPI1, TX)</td>
