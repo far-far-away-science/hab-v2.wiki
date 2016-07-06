@@ -14,10 +14,10 @@
     <td>L</td>
   </tr>
   <tr>
-    <td>AFSK signal generation (DAC1)</td>
+    <td>AFSK signal generation (DAC2)</td>
     <td>1</td>
-    <td>2</td>
-    <td>9</td>
+    <td>4</td>
+    <td>15</td>
     <td>VH</td>
   </tr>
   <tr>
