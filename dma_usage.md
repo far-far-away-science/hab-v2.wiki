@@ -3,9 +3,12 @@
     <th width="100%">Device / function</th>
     <th>channel</th>
     <th>request</th>
+    <th>priority</th>
   </tr>
   <tr>
-    <td>Y</td>
-    <td>ADC_IN18</td>
-    <td>N/A</td>
+    <td>AFSK signal generation (DAC1)</td>
+    <td>2</td>
+    <td>9</td>
+    <td>VH</td>
   </tr>
+</table>
