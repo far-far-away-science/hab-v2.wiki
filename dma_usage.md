@@ -28,7 +28,7 @@
     <td>H</td>
   </tr>
   <tr>
-    <td>Read accelerometer data (SPI1, TX)</td>
+    <td>Write to SD card (SPI1, TX)</td>
     <td>1</td>
     <td>3</td>
     <td>1</td>
