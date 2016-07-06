@@ -7,6 +7,13 @@
     <th>priority</th>
   </tr>
   <tr>
+    <td>Trace USART2</td>
+    <td>1</td>
+    <td>7</td>
+    <td>4</td>
+    <td>VH</td>
+  </tr>
+  <tr>
     <td>AFSK signal generation (DAC1)</td>
     <td>1</td>
     <td>2</td>
