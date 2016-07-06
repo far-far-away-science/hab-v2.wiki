@@ -7,7 +7,7 @@
     <th>priority</th>
   </tr>
   <tr>
-    <td>Trace USART2 TX</td>
+    <td>Test trace (USART2, TX)</td>
     <td>1</td>
     <td>4</td>
     <td>4</td>
