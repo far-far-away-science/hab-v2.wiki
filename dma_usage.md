@@ -28,9 +28,16 @@
     <td>M</td>
   </tr>
   <tr>
-    <td>Write to SD card (SPI1, TX)</td>
+    <td>SD card/sensors (SPI1, TX)</td>
     <td>1</td>
     <td>3</td>
+    <td>1</td>
+    <td>H</td>
+  </tr>
+  <tr>
+    <td>SD card/sensors (SPI1, RX)</td>
+    <td>1</td>
+    <td>2</td>
     <td>1</td>
     <td>H</td>
   </tr>
