@@ -11,7 +11,7 @@
     <td>1</td>
     <td>7</td>
     <td>4</td>
-    <td>H</td>
+    <td>L</td>
   </tr>
   <tr>
     <td>AFSK signal generation (DAC1)</td>
