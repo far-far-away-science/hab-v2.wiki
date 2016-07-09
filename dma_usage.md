@@ -1,5 +1,7 @@
 Used to run telemetry code:
 
+(please note that DAC1 and SPI share the same DMA as they will never run at the same time).
+
 <table>
   <tr>
     <th width="100%">Device / function</th>
