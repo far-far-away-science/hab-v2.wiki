@@ -1,0 +1,1 @@
+Install xastir :) That's about it. I'm using https://www.argentdata.com/products/otplus.html SMTversion for my TNC and just any old radio will do at that point.
