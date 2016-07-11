@@ -9,6 +9,7 @@ Follow us on [facebook](https://www.facebook.com/ffascience) and [twitter](https
 * [Environment setup](environment_setup)
 * [Compiling and running](compiling_and_running)
 * [Development hardware list](development_hardware_list)
+* [APRS software Linux](aprs_software_linux)
 
 ***
 
