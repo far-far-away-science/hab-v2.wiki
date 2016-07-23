@@ -7,4 +7,6 @@ You will need to install the following packages before you can run python projec
 1. matplotlib
 1. pylab
 
-You can use 'pip install [package_nane]' if package fails to install on Windows you can download prebuilt packages from http://www.lfd.uci.edu/~gohlke/pythonlibs/
+You can use 'pip install [package_nane]' if package fails to install on Windows you can download prebuilt packages from http://www.lfd.uci.edu/~gohlke/pythonlibs/ then install them using 'pip install [whl package file name]'.
+
+You might need to update pip before doing this by running 'python -m pip install --upgrade pip'
