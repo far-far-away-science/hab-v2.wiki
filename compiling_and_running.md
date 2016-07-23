@@ -43,7 +43,7 @@ gdb_memory_map disable
 ![main config](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-openocd-2.PNG)
 * Go to "Debugger" tab and enter the following text into "Config options:"
 ```
--f openocd.cfg -f interface/stlink-v2-1.cfg -f board/st_nucleo_l0.cfg
+-f openocd.cfg -f interface/stlink-v2-1.cfg -f board/st_nucleo_l073.cfg
 ```
 * In "GDB Client Setup/Executable" enter full path to "arm-none-eabi-gdb.exe" file.
 ![debug config](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-openocd-3.PNG)
