@@ -17,7 +17,6 @@ Follow us on [facebook](https://www.facebook.com/ffascience) and [twitter](https
 * [Sensors list](sensors_list)
 * [DMA usage](dma_usage)
 * [Balloon parts with weights](parts_with_weights)
-* [Quadcopter parts with weight](quadcopter_parts_with_weights)
 
 ***
 
