@@ -1,3 +1,5 @@
+Project uses Python 3.5 which can be found here: https://www.python.org/downloads/.
+
 You will need to install the following packages before you can run python projects:
 
 1. numpy
