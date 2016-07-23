@@ -33,15 +33,7 @@
 ```
 gdb_memory_map disable
 ```
-* Go to **scripts\board** folder and copy file **st_nucleo_l1.cfg** to **st_nucleo_l0.cfg**
-* Open new st_nucleo_l0.cfg file and make sure it looks like this (make sure you use **stm32l0.cfg** and not **stm32l1.cfg**):
-
-```
-source [find interface/stlink-v2-1.cfg]
-transport select hla_swd
-source [find target/stm32l0.cfg]
-reset_config srst_only
-```
+* Copy \hab-v2\tools\openocd\scripts\board\st_nucleo_l073.cfg file to OpenOCD **scripts\board** folder*.
 * Now go to Eclipse. Go to "Window\Preferences" menu. Select "Run\Debug\OpenOCD"
 * In a "Folder" specify bin-x64 folder (in a directory where you installed your OpenOCD)
 ![openocd path](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-openocd-1.PNG)
