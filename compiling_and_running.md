@@ -40,6 +40,10 @@ gdb_memory_map disable
 * Go to menu "Run\Debug Configurations" and select "GDB OpenOCD Debugging"
 * Add new launch configuration using (+) icon above the list
 * Select project you want to debug by pressing "Browse" button
+* Add the following to the **C/C++ Application**
+'''
+${config_name:com-telemetry}/com-telemetry.elf
+'''
 ![main config](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/eclipse-openocd-2.PNG)
 * Go to "Debugger" tab and enter the following text into "Config options:"
 ```
