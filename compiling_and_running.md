@@ -29,10 +29,7 @@
 # Debug
 
 * Go to the folder where you unzipped OpenOCD
-* Go to **scripts** folder and create file **openocd.cfg** which contains one line:
-```
-gdb_memory_map disable
-```
+* Copy **\hab-v2\tools\openocd\scripts\openocd.cfg** file to OpenOCD **scripts** folder.
 * Copy **\hab-v2\tools\openocd\scripts\board\st_nucleo_l073.cfg** file to OpenOCD **scripts\board** folder.
 * Now go to Eclipse. Go to "Window\Preferences" menu. Select "Run\Debug\OpenOCD"
 * In a "Folder" specify bin-x64 folder (in a directory where you installed your OpenOCD)
