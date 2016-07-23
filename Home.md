@@ -21,11 +21,6 @@ Follow us on [facebook](https://www.facebook.com/ffascience) and [twitter](https
 
 ***
 
-* [RF receivers for quadcopter APRS/ADF](rf_receivers_for_quadcopter)
-
-***
-
-* [Fox hunt](fox_hunt)
 * [Hardware checks](hardware_checks)
 
 ***
