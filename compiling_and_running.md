@@ -24,6 +24,11 @@
 * Open external tools configuration
 ![externhal tools config](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/st-link-in-eclipse-run-config.png)
 * Add new program and configure it thusly:
+* Location is a path to **ST-LINK_CLI.exe** file
+* Working directory should be set to:
+```
+${workspace_loc:/com-telemetry/${config_name:com-telemetry}}
+```
 ![configure st-link](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/st-link-in-eclipse.PNG)
 
 # Debug
