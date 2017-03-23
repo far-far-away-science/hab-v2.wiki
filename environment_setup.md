@@ -11,6 +11,7 @@
   * http://www.eclipse.org/downloads
 * Install GNU ARM Eclipse plugin
   * http://gnuarmeclipse.github.io/downloads
+  * **[A workaround](http://gnuarmeclipse.github.io/blog/2017/01/29/plugins-install-issue/) may be required to fix SSL issues**
   * Plugin update URL to type into Eclipse is: http://gnuarmeclipse.sourceforge.net/updates
 ![eclipse gnu arm plugin](https://github.com/far-far-away-science/hab-blobs/blob/master/wiki-images/install-eclipse-openocd.gif)
 * Download and install ARM GCC toolset (use installer and default location)
